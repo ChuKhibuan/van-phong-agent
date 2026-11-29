@@ -28,6 +28,7 @@ Cách gửi file, số lần chỉnh sửa miễn phí, mẫu tin nhắc thanh t
 - (24/11/2026 · chị dặn) Sáng 24/11/2026 không check Zalo khách lạ (nghỉ một lần, đã thêm dòng vào lịch chính). Từ 25/11 trực 8:00–10:30 như thường.
 
 ## Bài học từ việc thật
+- (29/11/2026 · tổng kết khách tuần) Tuần 23–29/11 lịch trực Zalo 8:00–10:30 chỉ chạy đúng khung 2/7 ngày (máy bật muộn, lượt chạy bù quá giờ thì dừng) nên không biết thật có bao nhiêu khách lạ. Mỗi ngày ghi Board 1 dòng "Zalo DD/MM: N khách lạ" kể cả 0 và ghi có trực được không; khách đã báo giá (Phương Thảo, Nhóm 06…) thì hỏi chị kết quả và ghi Nhap_tin.
 - (23/11/2026 · QA chuyển) Nhận ảnh báo giá đã QA đạt: chỉ soạn tin nháp (Nhap_tin `cho_duyet`) kèm ảnh để trình chị, không gửi khách; xưng hô theo tên khách, không ghi số liên hệ khách vào repo/Drive.
 - (22/11/2026 · tổng kết khách tuần) Không đếm được khách lạ cả tuần vì chỉ ghi khi cần chị. Mỗi khách lạ (kể cả khách chị/nhân viên đang nhắn trực tiếp) ghi 1 dòng Nhap_tin kèm nguồn (Page, bài nhóm, cmt dạo…) và kết quả cuối ngày; lượt trực không có khách ghi Board "0 khách lạ".
 - (21/11/2026 · Chrome mất kết nối lúc check Zalo 18:00) Claude in Chrome không kết nối sau 3 lần thử → dừng, ghi Board `waiting` "Cần chị" (handoff qa) nhờ chị mở Chrome, bấm biểu tượng Claude đăng nhập lại rồi xem Zalo; không đoán nội dung tin chưa đọc, không thử lại vòng vòng.
