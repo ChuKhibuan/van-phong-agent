@@ -19,7 +19,7 @@ Phòng: `sales` · Subagent: không.
 4. **Đọc nội quy nhóm** và đọc đủ bài. Bỏ nhóm cấm bình luận dịch vụ hoặc cấm để số điện thoại.
 5. **Chống trùng:** đối chiếu link, nội dung bài và các bình luận đang có với tab `Cmt_dao`. Bỏ bài Page hoặc tài khoản chủ Page đã trả lời.
 6. **Viết** 1–2 câu, dưới 300 ký tự, nói đúng dịch vụ khách cần. **Bắt buộc** có liên hệ: "ib bên em hoặc nhắn em ZAL: 0945115516". Viết "ZAL" là cố ý để Facebook không chặn chữ Zalo, không sửa thành Zalo. Chưa có giá thì xin brief. Không bịa kinh nghiệm, tiến độ, thiết bị, điều khoản thanh toán.
-   - **Chiến dịch cuối năm (01–31/12/2026, `tri-thuc/chien-dich/2026-12-cuoi-nam.md`):** dành một nửa số bình luận mỗi lượt cho bài thuộc 3 mũi: (1) video tổng kết năm / Year End Party; (2) video sản phẩm, quà Tết, clip bán hàng; (3) tìm editor ngoài lâu dài. Tìm ở nhóm doanh nghiệp, sự kiện, bán hàng; tránh nhóm cấm quảng cáo. Số lượt và các luật khác giữ nguyên.
+   - **Chiến dịch cuối năm: ĐANG TẠM DỪNG** (30/11, chị muốn xem tóm tắt trước). Cmt dạo theo cách cũ, không chia theo mũi, cho tới khi Bộ não báo lại.
    - Nhóm tiếng Anh: viết bằng tiếng Anh, mời inbox hoặc nhắn qua Page.
 7. **Trước khi gửi:** chọn Page "Vít media" ở bộ chọn danh tính. Thấy dòng "Bình luận dưới tên Vít media" rồi mới bấm gửi. Đọc lại nội dung một lần.
 8. **Sau khi gửi:** kiểm tra bình luận đã hiện dưới tên Page, lưu link bình luận (comment_id). Chưa rõ đã gửi được chưa thì ghi `chua_xac_minh`, **không gửi lại**.
@@ -44,7 +44,6 @@ Mục đích: kéo tương tác cho bài Vít media đã đăng trong nhóm. Ch�
 ## Nhật ký · tab `Cmt_dao` (Sheet văn phòng)
 Cột: `gio_dia_phuong | page | nhom | tuoi_bai | link_bai | noi_dung | trang_thai | link_binh_luan`
 `trang_thai`: `da_hien` / `chua_xac_minh` / `bo_qua (lý do)`.
-Trong chiến dịch cuối năm: bài thuộc mũi nào thì cột `nhom` thêm ở cuối " [mũi 1]", " [mũi 2]" hoặc " [mũi 3]" (tab không có cột ghi chú riêng).
 
 ## Mẫu câu
 - Edit: "Bên em nhận dựng short gym và chạy bộ, cắt nhịp rõ và thêm phụ đề theo yêu cầu ạ. Bạn ib bên em hoặc nhắn em ZAL: 0945115516 nhé."
