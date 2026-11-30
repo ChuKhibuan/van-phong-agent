@@ -19,7 +19,7 @@ Phòng: `sales` · Subagent: không.
 4. **Đọc nội quy nhóm** và đọc đủ bài. Bỏ nhóm cấm bình luận dịch vụ hoặc cấm để số điện thoại.
 5. **Chống trùng:** đối chiếu link, nội dung bài và các bình luận đang có với tab `Cmt_dao`. Bỏ bài Page hoặc tài khoản chủ Page đã trả lời.
 6. **Viết** 1–2 câu, dưới 300 ký tự, nói đúng dịch vụ khách cần. **Bắt buộc** có liên hệ: "ib bên em hoặc nhắn em ZAL: 0945115516". Viết "ZAL" là cố ý để Facebook không chặn chữ Zalo, không sửa thành Zalo. Chưa có giá thì xin brief. Không bịa kinh nghiệm, tiến độ, thiết bị, điều khoản thanh toán.
-   - **Chiến dịch cuối năm: ĐANG TẠM DỪNG** (30/11, chị muốn xem tóm tắt trước). Cmt dạo theo cách cũ, không chia theo mũi, cho tới khi Bộ não báo lại.
+   - **Chiến dịch cuối năm: chỉ chạy MŨI 1, thử đến 07/12/2026** (Bộ não báo 30/11). Mỗi lượt dành một nửa số bình luận cho bài cần video tổng kết năm / Year End Party, tìm ở nhóm doanh nghiệp, sự kiện; tránh nhóm cấm quảng cáo. Cột `nhom` trong `Cmt_dao` thêm ở cuối " [mũi 1]". Mũi 2, 3 chưa làm. Không đủ bài mũi 1 thì cmt bài thường, không nới luật. Sau 07/12 thì dừng phần này, chờ Bộ não báo.
    - Nhóm tiếng Anh: viết bằng tiếng Anh, mời inbox hoặc nhắn qua Page.
 7. **Trước khi gửi:** chọn Page "Vít media" ở bộ chọn danh tính. Thấy dòng "Bình luận dưới tên Vít media" rồi mới bấm gửi. Đọc lại nội dung một lần.
 8. **Sau khi gửi:** kiểm tra bình luận đã hiện dưới tên Page, lưu link bình luận (comment_id). Chưa rõ đã gửi được chưa thì ghi `chua_xac_minh`, **không gửi lại**.
