@@ -31,13 +31,13 @@ Tuần tính từ thứ Hai 00:00 đến Chủ nhật 17:00 (giờ VN).
    Không bịa số liệu. Không kết luận chất lượng kém nếu chưa có khách nào nói vậy: chỉ ghi "nghi vấn, cần chị xem".
 
 ## Gửi kết quả
-1. Viết `C:AI-Tổngho-so-rieng	ong-ketkhach-tuan-<yyyy-mm-dd>.md` (ngày Chủ nhật; thư mục riêng trên máy, KHÔNG đưa vào repo vì repo công khai, chị chốt 30/11), gồm:
+1. Viết `C:/AI-Tổng/ho-so-rieng/tong-ket/khach-tuan-<yyyy-mm-dd>.md` (ngày Chủ nhật; thư mục riêng trên máy, KHÔNG đưa vào repo vì repo công khai, chị chốt 30/11), gồm:
    - Số khách nhắn, số khách chốt, tỉ lệ chốt.
    - So với tuần trước (nếu đã có file tuần trước).
    - Bảng khách chưa chốt và bước rơi. Chỉ ghi tên Zalo, **không ghi SĐT/STK**.
    - Nguyên nhân chính và việc giao từng phòng.
 2. **Vào skill:** mỗi phòng được giao việc, thêm 1 dòng (không ghi tên khách) vào mục `## Bài học từ việc thật` của `tri-thuc/kien-thuc/<phòng>.md`. Mẫu dòng: `- (dd/mm/yyyy · tổng kết khách tuần) <bài học/việc cần đổi>`.
-3. **Báo Bộ não:** append `Inbox!A1`: `[timestamp, "sales", "bo-nao", "message", "Tổng kết khách tuần dd/mm: X nhắn, Y chốt (Z%). Nguyên nhân chính: … Việc giao: … File: C:AI-Tổngho-so-rieng	ong-ketkhach-tuan-<ngày>.md", "new", ""]`. Bộ não chia việc cho các đội liên quan.
+3. **Báo Bộ não:** append `Inbox!A1`: `[timestamp, "sales", "bo-nao", "message", "Tổng kết khách tuần dd/mm: X nhắn, Y chốt (Z%). Nguyên nhân chính: … Việc giao: … File: C:/AI-Tổng/ho-so-rieng/tong-ket/khach-tuan-<ngày>.md", "new", ""]`. Bộ não chia việc cho các đội liên quan.
 4. **Báo chị:** append Board:
    - Tỉ lệ dưới 20%: `sales | waiting | Cần chị: tỉ lệ chốt tuần Z% (Y/X), đề xuất xem lại … | 100 | qa`.
    - Không thì: `sales | done | Tổng kết khách tuần dd/mm: Y/X chốt (Z%) | 100`.
