@@ -1,5 +1,5 @@
 # Chiến dịch cuối năm VÍT MEDIA · 01/12 – 31/12/2026 (chị giao 30/11)
-n**⏸ TẠM DỪNG (chị bảo 30/11): chờ chị xem tóm tắt. Chưa đăng bài chiến dịch, chưa đổi hướng cmt dạo/đăng nhóm, chưa đọc Zalo cho tới khi chị đồng ý.**
+**▶ Chị cho chạy lại 30/11, CHỈ MŨI 1 (thử đến 07/12):** đăng bài mũi 1 và cmt dạo theo mũi 1. Mũi 2, 3 chờ chị bảo.
 
 Mục tiêu: nhiều khách giá trị lớn hơn (doanh nghiệp, đơn vị sự kiện, shop), không chỉ đơn slide/Canva nhỏ. Nhắn tin khách trước mắt do người của chị và CSKH lo; agent đọc tin để lấy nhu cầu.
 
