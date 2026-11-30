@@ -19,6 +19,7 @@ Bảng giá, gói dịch vụ, cách báo giá, mẫu tin nhắn, cách nhắc k
 - (20/11/2026, chị dạy) Khách lạ đã có người bên mình (chị/nhân viên) nhắn trực tiếp thì agent dừng, không nhắn chồng. Khách có nhắn trong ngày nhưng không chốt đơn nào: sau 20–30 ngày không có đơn, Bán hàng soạn tin hỏi thăm tặng voucher giảm 15% cho mọi dịch vụ VÍT MEDIA, chuyển QA chờ chị duyệt rồi người mới gửi (theo `cong-thuc/nhac-khach.md`). Voucher 15% chỉ dùng cho tình huống này; chưa có hạn dùng/mã thì ghi `Hỏi chủ:` chứ không tự đặt.
 
 ## Bài học từ việc thật
+- (30/11/2026 · tổng kết khách tuần 29/11) Tiếp tục cmt dạo nhưng không tăng lượt khi khâu trực Zalo còn hở. Ghi tên người đăng bài đã bình luận vào cột ghi chú Cmt_dao để tuần sau đối chiếu với khách Zalo.
 - (29/11/2026 · tổng kết khách tuần) Tuần 23–29/11: 92 bình luận dạo (gấp đôi tuần trước) nhưng 0 khách ghi nhận, 2 khách có báo giá đều kẹt chờ duyệt (e), 0% chốt. Ghi tên người đăng bài đã bình luận vào ghi chú Cmt_dao để đối chiếu khách Zalo; chưa tăng lượt cmt dạo khi khâu trực Zalo còn hở.
 - (27/11/2026 · việc lặp lại) Cmt dạo 2 lượt (11:22: 5 bình luận; 15:41: 4 bình luận) chạy theo công thức `cong-thuc/cmt-dao.md`, không có điều chỉnh mới. Bài khách ghi hạn gấp (như "gấp hạn 18h" 27/11, "hạn 29/11" 26/11) thì ưu tiên bình luận trước vì khách cần người nhận ngay.
 <!-- Vòng nâng cấp cuối ngày ghi vào đây. Mới nhất ở trên. Mỗi dòng: - (dd/mm/yyyy · nguồn) bài học -->

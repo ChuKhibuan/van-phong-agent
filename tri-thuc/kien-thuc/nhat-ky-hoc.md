@@ -33,3 +33,4 @@
 | 26/11/2026 | Nâng cấp hằng ngày: cmt dạo khi nhóm chính thiếu khách thì tìm "cần dựng video"; chia sẻ hàng loạt Page phải kiểm lại hôm sau | sales, dang-bai |
 | 27/11/2026 | Nâng cấp hằng ngày: video thực phẩm có lời voice nói công dụng sức khoẻ phải báo QA/chị; lượt đăng ban đêm thì idle, bù ở 15h; 10 nhóm chia sẻ mới chưa kiểm; cmt dạo ưu tiên bài hạn gấp | dung, qa, dang-bai, sales |
 | 28/11/2026 | Nâng cấp hằng ngày: báo giá đổi phạm vi trong ngày thì thêm phần mới + banner đầu file, Board ghi rõ thay dòng cũ; ảnh dựng từ phần mới nhất | tiep-nhan, thiet-ke |
+| 30/11/2026 | Tổng kết khách tuần 29/11 (sales): 0 chốt/2 khách báo giá, kẹt chờ chị duyệt; trực Zalo hở; việc giao Giao hàng, Báo giá, Bán hàng | giao-hang, tiep-nhan, sales |
