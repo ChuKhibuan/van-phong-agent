@@ -35,7 +35,7 @@
 - ⛔ vieclamitcnttvietnam · Việc Làm AI · 109K · 23 (20/11: không có ô đăng)
 - ✅ 2700193050346256 · Claude - Codex - Grok - AI Agent VN · 56K · 23
 - 🔻 groupaivietnam · Cộng đồng AI Việt Nam (Grok, ChatGPT, Gemini…) · 315K · 17 (từ chối 1 lần: bài 19/11 bù; đăng cuối 19/11 bù)
-- ✅ 808925604828645 · KOL AI GO GLOBAL · 30K · 37
+- ⛔ 808925604828645 · KOL AI GO GLOBAL · 30K · 37 (30/11: không xem được nhóm)
 - ✅ vinhomesoceanparkofficialhdmb · Tự Học AI - Chia sẻ kiến thức · 26K · 35
 - ⏳ 1342038416404962 · Chưa Biết AI Nhưng Thích Kinh Doanh Online · 346K · 21 (20/11 chờ duyệt)
 - ⚠️ aithatdecongdongaivietnam · AI THẬT DỄ · 60K · 31
@@ -247,8 +247,8 @@
 - ⛔ 1011713702919105 · ĐỔI MỚI DẠY HỌC BẰNG CNTT · 115K · 0 (19/11 không có ô đăng)
 - ⏳ 236937142536372 · Giáo dục STEM - AI · 78K · 0 (19/11 chờ duyệt)
 - ⏳ 24037123512640076 · CĐ Giáo Viên Học AI Miễn Phí · 29K · 1 (19/11 chờ duyệt)
-- ✅ ungdungaitronggiaoduc · Ứng dụng AI trong Giáo dục · 78K · 37
-- ✅ sinhvien.dhhp · Trường Đại học Hải Phòng · 48K · 50 (chỉ bài slide cho sinh viên)
+- ⛔ ungdungaitronggiaoduc · Ứng dụng AI trong Giáo dục · 78K · 37 (30/11: không xem được nhóm)
+- ⏳ sinhvien.dhhp · Trường Đại học Hải Phòng · 48K · 50 (chỉ bài slide cho sinh viên; 30/11 chờ duyệt)
 - ✅ quatangthaycogiao · Quà tặng thầy cô · 1K · 51
 - ✅ 1351316929850950 · Quà tặng 20/11 · 22K · 149 (bài 20/11 đã duyệt)
 - ⛔ Cộng Đồng Giáo Viên Tiểu Học (chưa có mã, nhóm mới tham gia 20/11) · bị gỡ 20/11
