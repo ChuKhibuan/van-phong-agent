@@ -1,4 +1,4 @@
-# Báo giá · Reel Instagram 30–45 giây · khách Lê Phương Thảo (Zalo VÍT MEDIA, 23/11/2026)
+# Báo giá · Reel Instagram 30–45 giây · khách reel (Zalo VÍT MEDIA, 23/11/2026)
 
 Phòng Báo giá (`tiep-nhan`) soạn theo brief CSKH. Chị chủ dặn **không chờ khách trả lời**, báo giá bằng thông tin đang có và ghi giả định; khách không nêu ngân sách nên đưa **3 hướng đơn giản / chuyên nghiệp / nhiều hiệu ứng**. **Giá chờ chị duyệt, CSKH chưa gửi khách.** Chỉ ghi giá tổng, không ghi STK.
 Mẫu: `D:\2.Vid media\Tư liệu thiết kế vít media\Thiết kế file báo giá\mẫu.jpg` (+ `logo.png`), đúng bố cục 3 cột.

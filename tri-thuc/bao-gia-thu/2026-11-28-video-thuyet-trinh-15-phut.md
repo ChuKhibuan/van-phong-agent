@@ -1,4 +1,4 @@
-# Báo giá · Video thuyết trình ~15 phút · Chương 6 "Nghĩa tường minh và nghĩa hàm ẩn" (Nhóm 06)
+# Báo giá · Video thuyết trình ~15 phút · nhóm sinh viên
 
 > **ĐÃ ĐỔI PHẠM VI (28/11):** đã có sẵn nhân vật mấp máy khớp thoại và giọng đọc. Dùng **Phần 3** ở cuối; giá và chữ ảnh ở Phần 1–2 chỉ để tham khảo.
 
@@ -7,7 +7,7 @@ Nguồn: kịch bản `D:\KB.docx` (~3.200 chữ); clip mẫu `D:\26.10.9.ppt.mp
 
 ## Phần 1 · Phân tích nội bộ
 
-- Khách: nhóm sinh viên (Nhóm 06, có GVHD). Chưa nêu ngân sách và hạn nộp.
+- Khách: nhóm sinh viên (có GVHD). Chưa nêu ngân sách và hạn nộp.
 - Khối lượng: ~15 phút, dài hơn clip mẫu khoảng 4 lần; khoảng 40 mốc hình (VIS), khoảng 18 chỗ ghi "minh hoạ"; nhiều chữ học thuật, phải soát kỹ chính tả và thuật ngữ.
 - Độ khó: trung bình. Khối lượng lớn là chính.
 - Công thức: giá = (giờ × 70.000đ + công cụ AI) × (1 + vận hành/dự phòng) ÷ 0,75, làm tròn.

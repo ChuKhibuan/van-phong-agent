@@ -4,11 +4,11 @@ Bộ não đọc file này khi chủ hỏi "còn việc gì dở", "hôm qua là
 
 - (từ 15/11) **Bài Video AI** · Thiết kế: xuất PNG 2000x2000 từ Canva, gắn vào Notion https://app.notion.com/p/4195833762e1814da739fbe9e4070911 (Chờ duyệt). Chủ duyệt → Đăng bài lên lịch. Chi tiết: `tri-thuc/tong-ket/2026-11-15.md` mục 4.
 - (từ 15/11) **Ảnh người + robot cho bài edit video** · Thiết kế: ảnh đã tạo (https://www.canva.com/M/MAHbAGYn3Yo), chờ chủ xem và gửi file PA-C để ghép. Inbox dòng 36, 43, 44 đang error.
-- (từ 20/11) **Khách Trúc Lam** · Giao hàng: xin xem video mẫu đã dựng, chờ chị chọn link mẫu (Board `waiting`).
-- (từ 20/11) **Khách Trang Lê** · Giao hàng → Báo giá: video BĐS chạy FB ads, thiếu thời lượng, số video, hạn, ngân sách; có người bên mình đang nhắn trực tiếp, agent không nhắn chồng (Inbox 07:56, 08:11).
+- (từ 20/11) **Khách xin mẫu 20/11** · Giao hàng: xin xem video mẫu đã dựng, chờ chị chọn link mẫu (Board `waiting`).
+- (từ 20/11) **Khách video BĐS 20/11** · Giao hàng → Báo giá: video BĐS chạy FB ads, thiếu thời lượng, số video, hạn, ngân sách; có người bên mình đang nhắn trực tiếp, agent không nhắn chồng (Inbox 07:56, 08:11).
 - (từ 21/11) **Zalo khách lạ chiều 21/11** · Giao hàng: Chrome mất kết nối lúc 18:00, chưa xem tin chưa đọc; chờ chị đăng nhập lại Claude in Chrome (Board `waiting`).
 - (từ 21/11) **Bài nhóm chờ duyệt** · Đăng bài: kiểm `my_pending_content` các nhóm đăng bù 21/11 và 24/11, cộng 20 nhóm chia sẻ Reel 25/11, 20 nhóm Black Friday 26/11 và 10 nhóm Video tổng kết 27/11 (chưa kiểm hiện / chờ duyệt / bị gỡ) (sáng 24/11: ecomboss.vn, editvideobatdongsan; nhật ký `nhom-facebook.md`).
 - (từ 21/11) **Page Black Friday 23–29/11** · Đăng bài: 7 bài đã lên lịch, kiểm bài lên đúng giờ, ghi kết quả.
-- (từ 23/11) **Báo giá Reel Instagram khách Phương Thảo** · Giao hàng: soạn tin nháp kèm ảnh, chờ chị duyệt rồi mới gửi (Board `waiting` 16:45, `tri-thuc/bao-gia-thu/2026-11-23-reel-instagram-sinh-vien-phuong-thao.md`).
-- (từ 26/11) **Video Trà thảo mộc (4 clip, Thanh Thanh)** · Dựng: chờ chị duyệt; voice có câu công dụng sức khoẻ cần QA xem trước khi giao.
-- (từ 28/11) **Báo giá video thuyết trình 15 phút Nhóm 06** · Báo giá: chờ chị duyệt bản phạm vi mới (Phần 3, `tri-thuc/bao-gia-thu/2026-11-28-video-thuyet-trinh-15-phut.md`); chưa dựng ảnh, chưa gửi khách.
+- (từ 23/11) **Báo giá Reel Instagram khách reel** · Giao hàng: soạn tin nháp kèm ảnh, chờ chị duyệt rồi mới gửi (Board `waiting` 16:45, `tri-thuc/bao-gia-thu/2026-11-23-reel-instagram-sinh-vien.md`).
+- (từ 26/11) **Video Trà thảo mộc (4 clip)** · Dựng: chờ chị duyệt; voice có câu công dụng sức khoẻ cần QA xem trước khi giao.
+- (từ 28/11) **Báo giá video thuyết trình 15 phút nhóm thuyết trình 28/11** · Báo giá: chờ chị duyệt bản phạm vi mới (Phần 3, `tri-thuc/bao-gia-thu/2026-11-28-video-thuyet-trinh-15-phut.md`); chưa dựng ảnh, chưa gửi khách.
