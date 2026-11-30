@@ -22,7 +22,7 @@
 - ⏳ 1385451906420187 · Vibe Code kiếm cơm · 238K · 210 (dân code, chỉ bài AI tự động hoá; 21/11 share bài Page vào chờ duyệt)
 - ⏳ 1359330548727601 · Học AI cùng Thầy Quân · 44K · 2 (20/11 chờ duyệt)
 - ⛔ chillcungai · Chill Cùng AI · 39K · 0 (20/11: không có ô đăng)
-- ✅ 810258490950782 · AI Chất – Tự học & Ứng dụng AI · 106K · 0
+- ⛔ 810258490950782 · AI Chất – Tự học & Ứng dụng AI · 106K · 0 (24/11: không có ô đăng)
 - ✅ 3712664498898927 · Làm Video AI - Ảnh AI · 10K · 22
 - ⛔ 1433716684430309 · Cộng đồng AI Video Affiliate · 14K · 0 (20/11: không có ô đăng)
 - ✅ 1401089638227050 · Học AI thật dễ · 10K · 52
@@ -85,7 +85,7 @@
 - ⛔ đã bỏ từ trước: 362039643961239, 861108920047086, nghienaiviet.official, 191674195436205, 933483946694711, 221163343067169, 1335150193545289
 
 ## 2. Edit video, quay dựng, YouTube/TikTok → bài "nhận edit video", "dựng video TikTok/Reels"
-- ✅ 1015618225564308 · ❤️ Học Hỏi Edit Video ❤️ · 49K · 4
+- ⏳ 1015618225564308 · ❤️ Học Hỏi Edit Video ❤️ · 49K · 4 (24/11 chờ duyệt)
 - 🔻 hocvalamyoutuber · Học và Làm Youtuber · 104K · 76 (từ chối 1 lần: 19/11 bài chia sẻ Page; đăng cuối 19/11 sáng)
 - ⛔ 1585053268324151 · Tìm Biên Kịch - Diễn Viên - Ekip · 22K · 3 (21/11: không có ô đăng)
 - ⚠️ 2454178958083954 · Quay Dựng Phim & Chụp Ảnh Freelancer HCM · 30K · 24
@@ -117,7 +117,8 @@
 - ✅ 301418383296490 · CỘNG ĐỒNG DOANH NGHIỆP · 24K · 89
 - ✅ 1577172422889600 · Hiệp hội doanh nghiệp vừa và nhỏ · 79K · 294
 - ✅ 314520652889581 · HCM - SME · 29K · 15 (bài 19/11 đã duyệt)
-- ✅ 1747827395441261 · Quà tặng doanh nghiệp - Giỏ Quà Tết · 302K · 555
+- ⏳ 1747827395441261 · Quà tặng doanh nghiệp - Giỏ Quà Tết · 302K · 555 (30/11 share bài Page chờ duyệt)
+- ✅ Quà tặng tốt nghiệp, quà tặng sự kiện (chưa có mã, thấy trong hộp "Chia sẻ lên nhóm" của Page) · 30/11 share bài Page lên thẳng
 - ✅ 1123827865589021 · Quà tặng 20/10, 8/3, 20/11 · 25K · 391
 - ⚠️ 304899715525052 · Giúp Nhau Khởi Nghiệp & Hợp Tác · 16K · 122
 - ⚠️ 141688767751097 · Khởi Nghiệp & Nhượng quyền F&B · 83K · 63
@@ -209,7 +210,7 @@
 - ⛔ 4155720068032203 · NHẬN LÀM SLIDE, CANVA, PHOTOSHOP · 11K · 0 (22/11: không có ô đăng)
 - ⏳ 1815173195819041 · NHẬN LÀM SLIDE THUYẾT TRÌNH THUÊ · 17K · 32 (21/11 chờ duyệt)
 - ⚠️ nguyensang.excelonline · Thủ thuật Word, Excel, PowerPoint · 355K · 4
-- ✅ otips · Thủ thuật Excel, Word, PowerPoint - lisp.vn · 887K · 20
+- ⏳ otips · Thủ thuật Excel, Word, PowerPoint - lisp.vn · 887K · 20 (24/11 chờ duyệt)
 - ⏳ 943798678140373 · Nhận làm Slide, Canva, Elearning · 11K · 5
 - ⏳ 690961186617861 · Làm Thuê PowerPoint-Canva (giá HSSV) · 3K · 6
 - ⏳ 1475628089726640 · Nhận làm Slide, Canva, Photoshop · 3K · 11
@@ -264,9 +265,9 @@
 - ✅ 410604021779590 · Việc Làm Marketing & Truyền Thông · 75K · 89
 - ⛔ 293234120544192 · Tuyển dụng Marketing · 158K · 66 (bị gỡ 20/11)
 - ✅ 1677886959355972 · Việc làm Marketing Online · 17K · 62
-- ✅ 257312137406422 · Tuyển Dụng Digital Marketing HN · 176K · 34
+- ⛔ 257312137406422 · Tuyển Dụng Digital Marketing HN · 176K · 34 (25/11: admin gỡ bài ngay)
 - ✅ ViecLamMarketing.ViecLamVui · Việc Làm Marketing · 42K · 21
-- ✅ 2448917765429233 · CĐ Marketing & Advertising - Agency · 77K · 115
+- ⏳ 2448917765429233 · CĐ Marketing & Advertising - Agency · 77K · 115 (30/11 chờ duyệt, nhóm đã chuyển sang duyệt tay)
 - ✅ 955990820634495 · TUYỂN DỤNG MEDIA: QUAY, DỰNG, CONTENT · 12K · 119
 - ✅ 3105314469798239 · Tuyển Dụng Content Marketing - Media · 130K · 139
 - ⚠️ topcv · CĐ Marketing – IT – Design – Freelancer · 37K · 7 (QC & bán dịch vụ cần admin chấp thuận)
