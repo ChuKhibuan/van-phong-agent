@@ -1,5 +1,6 @@
 # Chiến dịch cuối năm VÍT MEDIA · 01/12 – 31/12/2026 (chị giao 30/11)
 **▶ Chị cho chạy lại 30/11, CHỈ MŨI 1 (thử đến 07/12):** đăng bài mũi 1 và cmt dạo theo mũi 1. Mũi 2, 3 chờ chị bảo.
+**▶ Thêm 30/11, chị giao MŨI 2 (quà Tết):** ảnh `thiet-ke-bai-dangien-dich-cuoi-nammui-2_clip-qua-tet.png`; 10 bài nội dung, tìm hội nhóm quà Tết, đăng thí điểm 10 bài, rồi mỗi ngày 5 bài vào 5 nhóm đến hết 12/12.
 
 Mục tiêu: nhiều khách giá trị lớn hơn (doanh nghiệp, đơn vị sự kiện, shop), không chỉ đơn slide/Canva nhỏ. Nhắn tin khách trước mắt do người của chị và CSKH lo; agent đọc tin để lấy nhu cầu.
 
