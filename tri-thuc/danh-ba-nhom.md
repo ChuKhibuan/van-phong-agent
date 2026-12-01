@@ -116,7 +116,7 @@
 - ⛔ 507198864403865 · NHÓM BÍNH DẦN 1986 KINH DOANH · 58K · 77 (bị gỡ 20/11)
 - ✅ 301418383296490 · CỘNG ĐỒNG DOANH NGHIỆP · 24K · 89
 - ✅ 1577172422889600 · Hiệp hội doanh nghiệp vừa và nhỏ · 79K · 294
-- ✅ 314520652889581 · HCM - SME · 29K · 15 (bài 19/11 đã duyệt)
+- ⏳ 314520652889581 · HCM - SME · 29K · 15 (bài 19/11 đã duyệt) (30/11 Mũi 1 chờ duyệt)
 - ⏳ 1747827395441261 · Quà tặng doanh nghiệp - Giỏ Quà Tết · 302K · 555 (30/11 share bài Page chờ duyệt)
 - ✅ Quà tặng tốt nghiệp, quà tặng sự kiện (chưa có mã, thấy trong hộp "Chia sẻ lên nhóm" của Page) · 30/11 share bài Page lên thẳng
 - ✅ 1123827865589021 · Quà tặng 20/10, 8/3, 20/11 · 25K · 391
@@ -269,7 +269,7 @@
 - ✅ ViecLamMarketing.ViecLamVui · Việc Làm Marketing · 42K · 21
 - ⏳ 2448917765429233 · CĐ Marketing & Advertising - Agency · 77K · 115 (30/11 chờ duyệt, nhóm đã chuyển sang duyệt tay)
 - ✅ 955990820634495 · TUYỂN DỤNG MEDIA: QUAY, DỰNG, CONTENT · 12K · 119
-- ✅ 3105314469798239 · Tuyển Dụng Content Marketing - Media · 130K · 139
+- ⏳ 3105314469798239 · Tuyển Dụng Content Marketing - Media · 130K · 139 (30/11 Mũi 1 chờ duyệt)
 - ⚠️ topcv · CĐ Marketing – IT – Design – Freelancer · 37K · 7 (QC & bán dịch vụ cần admin chấp thuận)
 - ⚠️ vieclamdigital · Việc làm digital marketing · 111K · 68
 - ⏳ 253796501153947 · Việc làm MARKETING HN · 191K · 77
@@ -334,3 +334,22 @@
 - Ngành cưới (danh sách cũ, nay xem mục 11; nhóm nào chưa có ở mục 11 thì kiểm trước khi đăng). Gồm congdong.cuoihoi, 350885370830288, hiephoicuoihoi, codausapcuoichiasekinhnghiem, cudanhanoi.fb, 131167553719168, 3723744707839887, hoicodausapcuoichiasekinhnghiemcuoisaigon, 1917275441938362, 755843242505987, 411936808391124, HoiCoDauSapCuoi, 186690114797505, 807666833075358, 500501932547697, hoisapcuoihaiphong, hoicodausapcuoi.vietnamese, congdongcuoihoi.vn, 705581082594915, 158262300494812.
 - Nhóm nước ngoài (tiếng Anh): 147032671260514, 294830932856749, 1126963997314568, 1155257268851946, 1173532240001355, 1535727757545719, 6100423586635776, 1319176705676218, freevideoeditorgroup, videoeditors25, ProfessionalVideoEditors, 1012045722764857, editingvideofilms.
 - Không liên quan: ltdsoftware, các nhóm FU Hòa Lạc (966715394202687, fptuhoalac, 1440203522931298, hoalacfu, fuhoalacc, 1301677703935713), 1606891834133651, discordvietnamcommunity, 1841265619827038, nghiencongviet2, 707587578483411, 784750357131816, 422810380451521, tuyendungdesignerhcm, 958351529677722, 374082719342208, 177918569257492, congdongsinhviekientruc, congdongcuoi, voz.congnghe (cấm bán hàng).
+
+## 12. Quà Tết (Page vào 30/11/2026) → bài quà Tết Q1–Q10 + ảnh mui-2
+Đã đọc /about 30/11. Nhóm công khai, vào ngay. Nhóm mua bán nên có thể duyệt bài tay hoặc không hợp dịch vụ video: bị gỡ thì ⛔.
+- ⚠️ 6219832564737018 · GIỎ QUÀ TẾT 2027 · 374K (luật: không quảng cáo/spam, không gắn link, không chia sẻ bài từ ngoài vào → chỉ đăng bài trực tiếp)
+- ✅ 1962169268048304 · GIỎ QUÀ TẾT 2027 · 335K (admin ưu tiên duyệt bài khách tìm hàng)
+- ✅ 339912475635265 · Giỏ Quà Tết - Hộp Quà Tết 2027 · 156K
+- ✅ 1014706703309025 · GIỎ QUÀ TẾT SỈ & LẺ 2027 · 120K
+- ✅ 1905849669840132 · Chợ Phụ Kiện Trang Trí Tết - Giỏ Quà Tết · 104K
+- ✅ 197102605851181 · SỈ LẺ GIỎ QUÀ TẾT · 103K
+- ✅ xuongsileaodai · QUÀ TẾT - QUÀ TẶNG DOANH NGHIỆP · 100K
+- ✅ 550523795874972 · Chuyên Sỉ Lẻ Giỏ Quà - Hộp Quà Tết 2027 · 98K
+- ✅ 250657204545800 · GIỎ QUÀ TẾT 2027 · 68K
+- ✅ 1744735690090272 · GIỎ QUÀ TẾT 2027 – Quà Tết, Lẵng Quà, Phụ Kiện · 52K
+- ✅ 1536803603368330 · Chuyên Sỉ Lẻ Giỏ Quà - Hộp Quà Tết · 48K
+- ✅ 504831603899555 · Quà Tặng doanh nghiệp - Giỏ quà Tết · 46K
+- ✅ 521121648904723 · HỘP QUÀ TẾT 2027 · 39K
+- ✅ 758980583352283 · GIỎ QUÀ TẾT 2027 · 16K
+- ✅ 807381163380702 · Quà biếu tết - Hộp quà tết - Quà Tặng Doanh nghiệp · 13K
+- ⛔ 1230636954118370 · Giỏ Quà Tết - Hộp Quà Tết 2027 · 95K (nội quy cấm quảng cáo/spam và nội dung ngoài chủ đề; không xin vào)
