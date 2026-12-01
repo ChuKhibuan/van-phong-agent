@@ -12,3 +12,6 @@ Bộ não đọc file này khi chủ hỏi "còn việc gì dở", "hôm qua là
 - (từ 23/11) **Báo giá Reel Instagram khách reel** · Giao hàng: soạn tin nháp kèm ảnh, chờ chị duyệt rồi mới gửi (Board `waiting` 16:45, `tri-thuc/bao-gia-thu/2026-11-23-reel-instagram-sinh-vien.md`).
 - (từ 26/11) **Video Trà thảo mộc (4 clip)** · Dựng: chờ chị duyệt; voice có câu công dụng sức khoẻ cần QA xem trước khi giao.
 - (từ 28/11) **Báo giá video thuyết trình 15 phút nhóm thuyết trình 28/11** · Báo giá: chờ chị duyệt bản phạm vi mới (Phần 3, `tri-thuc/bao-gia-thu/2026-11-28-video-thuyet-trinh-15-phut.md`); chưa dựng ảnh, chưa gửi khách.
+- (từ 30/11) **Bộ video mẫu chiến dịch cuối năm** · Dựng/QA: chờ chị chọn mẫu chào khách và xác nhận khách cho giới thiệu; Dựng làm thêm showreel, mẫu quà Tết, mẫu một năm nhìn lại khi chị đồng ý (Board `waiting` 17:04).
+- (từ 30/11) **Chrome xin quyền facebook.com / Zalo mất kết nối** · Đăng bài, Giao hàng, Sales: chờ chị cho phép luôn và đăng nhập lại extension Claude.
+- (từ 30/11) **Quà Tết 5 bài/ngày 01–12/12** · Đăng bài: 15 nhóm đã vào; Mũi 1 xem khách đến 07/12 rồi đo.

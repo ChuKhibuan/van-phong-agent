@@ -20,6 +20,8 @@ Mọi phòng đọc file này trước khi làm việc: thương hiệu, giọng
 - (19/11/2026) Thời gian làm thường **24h**; khách cần gấp có thể tăng giá, mức tăng do chị tính khi báo giá (không tự đưa con số).
 
 ## Bài học từ việc thật
+- (30/11/2026 · Zalo mất kết nối 3 lần, Chrome xin quyền không ai bấm; lặp 4 dòng Board) Claude in Chrome mất kết nối hoặc chờ quyền: thử tối đa 3 lần rồi ghi MỘT dòng Board `waiting` "Cần chị: …" nêu việc bị kẹt và cách gỡ (mở Chrome, đăng nhập lại extension, cho phép facebook.com luôn); không ghi dòng lặp mỗi phòng một lần, không bình luận hay đăng khi chưa chắc.
+- (30/11/2026 · lặp lại nhiều lần trong ngày, chiến dịch cuối năm) **Chị đổi lệnh chiến dịch trong ngày** (tạm dừng → chạy lại chỉ mũi 1 → thêm mũi 2): đọc dòng ▶ mới nhất đầu `tri-thuc/chien-dich/2026-12-cuoi-nam.md` trước khi làm; dòng ⛔ TẠM DỪNG trong file phòng đã bị thay thì Bộ não sửa ngay, phòng không tự suy diễn. Chị giao trực tiếp thì ghi Board "(chị bảo trực tiếp)" kèm số lượng đúng.
 <!-- Vòng nâng cấp cuối ngày ghi vào đây. Mới nhất ở trên. Mỗi dòng: - (dd/mm/yyyy · nguồn) bài học -->
 - (23/11/2026 · chủ sửa, QA trả lại) Chuỗi báo giá: chữ Báo giá là nguồn duy nhất; chị đổi điều kiện ở khâu nào thì cập nhật file Báo giá trước (ghi commit), rồi ảnh, rồi QA, để chữ ba nơi khớp nhau.
 - (21/11/2026 · chị dặn khung trực chiều, Bộ não ghi sai rồi sửa) **Lịch chị dặn cho riêng một ngày** (ví dụ trực Zalo thêm 16:00–18:00 chiều 21/11) phải ghi ngay là "chỉ riêng ngày dd/mm" ở mọi file; không sửa lịch thường. Hôm đó `chung.md`, `giao-hang.md`, `kich-ban-tra-loi-nguoi-la.md` ban đầu ghi thành lịch thường rồi phải sửa lại. Sau ngày đó, lịch trở về như cũ.

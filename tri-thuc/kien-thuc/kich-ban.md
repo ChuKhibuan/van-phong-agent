@@ -24,6 +24,7 @@ Cấu trúc kịch bản, cách viết hook, độ dài, quy tắc phụ đề (
 - (20/11/2026, chị dạy qua Giao hàng) Khi soạn tin khách VÍT MEDIA, áp dụng 6 điều chăm khách ở `chung.md` (dòng 20/11): xưng anh/chị theo tên + ảnh đại diện, chỉ hỏi khi không đoán được; khách mới hỏi dịch vụ trên Zalo thì kết bạn (không kết bạn spam); khách gửi bill nói "em nhận được bill rồi", không nói đã nhận tiền; không lưu, không dùng lại STK cũ của chị; khách cũ 30 ngày không có đơn thì soạn tin hỏi thăm chờ chị duyệt; việc cần chị ghi Board `waiting` "Cần chị: …", handoff `qa`.
 
 ## Bài học từ việc thật
+- (30/11/2026 · QA trả lại 2D) Bài theo mùa (quà Tết, Noel): câu mở không được gợi ý dịp đã qua; viết như "còn X ngày" hoặc nói việc cần chuẩn bị sớm, không hỏi "xong chưa". Chiến dịch nhiều mũi: mỗi mũi 5 bài cho 5 kiểu nhóm khác nhau, kèm ảnh riêng; bài nào có ảnh in số Zalo thì ghi chú ở phiếu để Đăng bài lọc nhóm cấm số.
 <!-- Vòng nâng cấp cuối ngày ghi vào đây. Mới nhất ở trên. Mỗi dòng: - (dd/mm/yyyy · nguồn) bài học -->
 - (19/11/2026 · chủ sửa) Caption Page "Thông báo nghỉ" phải mở bằng nhãn loại bài ở dòng đầu (`THÔNG BÁO NGHỈ – …`); bản 18/11 thiếu nhãn nên chủ tự sửa sau khi đã lên lịch. Bài thông báo/sự kiện: dòng đầu = nhãn loại bài + nội dung chính, tự đối chiếu trước khi chuyển QA.
 - (19/11/2026 · chủ duyệt – lặp lại cách này) Caption Page xong thì ghi sẵn trên Board ngày lên lịch đề xuất (mặc định 09:00) để QA chỉ hỏi chủ một câu; chủ nói "đăng thẳng không qua QA" thì chuyển thẳng Đăng bài (handoff `dang-bai`), ghi rõ lời chủ trên Board.

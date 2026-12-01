@@ -11,6 +11,8 @@ Checklist kiểm tra trước khi giao: đúng brief, chính tả phụ đề, �
 - (15/11/2026) Báo giá/bảng giá VÍT MEDIA: kiểm theo mục IX của `vit-media/dinh-gia.md` (đủ 3 gói, phép tính khớp, ghi số lần sửa, giới hạn tạo lại cảnh AI, đúng hình thức sản xuất, không hứa quá, chữ đọc được trên điện thoại).
 
 ## Bài học từ việc thật
+- (30/11/2026 · QA duyệt bộ video mẫu) Video mẫu trước khi dùng chào khách: kiểm 4 điều ghi hỏi chị một lần: (1) khách có cho giới thiệu không (chưa xác nhận thì ghi "tự làm thử" hoặc không dùng), (2) nhạc thương mại / remix không công khai, (3) video nghi của đơn vị khác không dùng, (4) lời voice có ý sức khoẻ cần bỏ hoặc nói nhẹ.
+- (30/11/2026 · QA trả lại bài nhóm 2D, chiến dịch cuối năm) Bài mùa vụ (quà Tết, Noel): soát câu mở không được hiểu là đã qua dịp ("Tết xong mà khách chưa biết?" bị trả Kịch bản). Ảnh có số Zalo của công ty thì QA ghi rõ "nhóm cấm số điện thoại thì không dùng" ở dòng duyệt để Đăng bài lọc nhóm.
 - (27/11/2026 · việc thật) Video có lời voice nói công dụng sức khoẻ của sản phẩm (Trà thảo mộc, dựng tối 26/11): QA soát câu khẳng định công dụng, không có căn cứ từ khách thì đề nghị bỏ hoặc nói nhẹ, rồi mới cho chờ chị duyệt.
 - (24/11/2026 · QA đạt) Báo giá CV: đối chiếu ảnh với commit chữ cuối, kiểm không có STK, 3 gói sửa 1/2/3 đúng; ghi rõ "mẫu chung, chưa có khách" và "gửi khách do chị" ở dòng chờ duyệt.
 - (23/11/2026 · QA trả lại / chủ duyệt) Soát ảnh báo giá: đối chiếu từng dòng với **commit mới nhất** của file Báo giá (mô tả, thời gian, số lần sửa, dòng phí phát sinh); lệch chữ cũ → trả Thiết kế kèm mã commit. Đạt thì ghi `waiting` chờ chị; chị duyệt thì ghi `done` + handoff Giao hàng, ghi rõ "chưa gửi khách" nếu chị chưa cho gửi.
