@@ -35,3 +35,4 @@
 | 28/11/2026 | Nâng cấp hằng ngày: báo giá đổi phạm vi trong ngày thì thêm phần mới + banner đầu file, Board ghi rõ thay dòng cũ; ảnh dựng từ phần mới nhất | tiep-nhan, thiet-ke |
 | 30/11/2026 | Tổng kết khách tuần 29/11 (sales): 0 chốt/2 khách báo giá, kẹt chờ chị duyệt; trực Zalo hở; việc giao Giao hàng, Báo giá, Bán hàng | giao-hang, tiep-nhan, sales |
 | 30/11/2026 | Nâng cấp hằng ngày: chị đổi lệnh chiến dịch trong ngày thì đọc dòng ▶ mới nhất; bài theo mùa không mở bằng câu gợi dịp đã qua; video mẫu duyệt nội bộ chưa là cho công khai; Chrome kẹt quyền ghi một dòng Cần chị; xin thêm nhóm khi danh bạ không đủ xoay vòng | chung, dang-bai, qa, kich-ban, dung |
+| 01/12/2026 | Nâng cấp hằng ngày: trần 5 cmt/giờ tính cả lượt chị giao và lượt Đăng bài, đủ thì bỏ lượt tự chạy; nhóm admin gỡ bài đánh theo quy ước danh bạ (🔻; Board ghi ⛔ nên cần chốt); khách xin mẫu poster cần link mẫu sẵn theo dịch vụ | sales, dang-bai, giao-hang |

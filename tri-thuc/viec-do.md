@@ -15,3 +15,4 @@ Bộ não đọc file này khi chủ hỏi "còn việc gì dở", "hôm qua là
 - (từ 30/11) **Bộ video mẫu chiến dịch cuối năm** · Dựng/QA: chờ chị chọn mẫu chào khách và xác nhận khách cho giới thiệu; Dựng làm thêm showreel, mẫu quà Tết, mẫu một năm nhìn lại khi chị đồng ý (Board `waiting` 17:04).
 - (từ 30/11) **Chrome xin quyền facebook.com / Zalo mất kết nối** · Đăng bài, Giao hàng, Sales: chờ chị cho phép luôn và đăng nhập lại extension Claude.
 - (từ 30/11) **Quà Tết 5 bài/ngày 01–12/12** · Đăng bài: 15 nhóm đã vào; Mũi 1 xem khách đến 07/12 rồi đo.
+- (từ 01/12) **Khách Zalo xin mẫu poster 01/12** · Giao hàng: chưa có link mẫu poster, chờ chị chọn mẫu gửi khách (Board `waiting` 10:33).
