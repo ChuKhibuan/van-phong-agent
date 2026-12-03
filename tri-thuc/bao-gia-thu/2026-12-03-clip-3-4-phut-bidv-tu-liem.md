@@ -2,6 +2,8 @@
 
 Phòng Báo giá (`tiep-nhan`) soạn 03/12/2026 theo lệnh chị. Nguồn: `D:\42.video AI\Kịch bản CLIP 3 -4 phút.docx` (~1.870 chữ). **Giá chờ chị duyệt, chưa gửi khách, chưa làm ảnh.** Chỉ ghi giá tổng, không STK.
 
+> **BẢN GIẢM GIÁ (03/12, chị bảo mắc):** dùng **Phần 3** ở cuối (giảm khoảng 1 triệu mỗi gói bằng cách giảm phạm vi). Giá và chữ ảnh ở Phần 1–2 chỉ để tham khảo.
+
 ## Phần 1 · Phân tích nội bộ (KHÔNG đưa lên ảnh)
 - Khách: doanh nghiệp (ngân hàng), nội dung nội bộ cho Ban lãnh đạo; yêu cầu nghiêm túc, chính xác số liệu. Chưa nêu ngân sách, hạn nộp.
 - Kịch bản gồm 4 đoạn: chân dung chi nhánh, điểm sáng, 3 điểm nghẽn (3 phân cảnh), định vị 2030 + 3 trụ cột. Rất nhiều số liệu (khoảng 40 chỉ số), ít hình ảnh. Có chỗ còn trống "……" (từ khoá, tỷ trọng dư nợ trung dài hạn).
@@ -58,3 +60,31 @@ Giá trên 1,5 triệu: chị quyết. Mã giảm giá (nếu có): giá sau gi�
 - Số lần sửa áp dụng cho chữ, nhịp dựng, nhạc, màu; đổi nội dung hoặc làm lại cảnh đã duyệt tính riêng.
 - Slide in, giọng người thật, quay thêm: báo giá riêng.
 - Nếu phát sinh chỉnh sửa thêm chi tiết AI hoặc chi tiết ngoài sẽ tính thêm phí sau.
+
+## Phần 3 · Bản giảm khoảng 1 triệu mỗi gói (giảm phạm vi, không giảm giá trên cùng phạm vi)
+
+| Giờ | Basic | Standard | Premium |
+|---|---|---|---|
+| Đọc kịch bản, chia cảnh (Std/Pre: rút gọn lời đọc) | 1,5 | 3 | 4 |
+| Thiết kế khung (Basic dùng mẫu có sẵn) | 2,5 | 5 | 8 |
+| Biểu đồ, số liệu (5 / 10 / 16 chỉ số) | 3,5 | 6,5 | 10 |
+| Cảnh AI (2 / 5 / 12 cảnh) | 1 | 3,5 | 8 |
+| Giọng đọc AI, phụ đề, soát số liệu | 2,5 | 3 | 4 |
+| Dựng, motion, nhạc, xuất file | 6 | 10 | 14 |
+| Mở/kết thiết kế riêng | – | – | 3 |
+| Kiểm tra, công sửa | 2 | 4 | 7 |
+| **Tổng** | **19** | **35** | **58** |
+
+| Gói | Công cụ AI | Vận hành | Chi phí | Giá | Lãi thực |
+|---|---|---|---|---|---|
+| Basic | 50.000 | 15% | 1.587.000 | **2.100.000đ** | 24,4% |
+| Standard | 150.000 | 20% | 3.120.000 | **4.200.000đ** | 25,7% |
+| Premium | 300.000 | 25% | 5.450.000 | **7.300.000đ** | 25,3% |
+
+Basic lãi hơi dưới 25%, không hạ thêm được. Thay đổi so với Phần 2: Basic khoảng 2 phút 30, 5 chỉ số, 2 cảnh AI; Standard 3–4 phút, 10 chỉ số, 5 cảnh AI; Premium 16 chỉ số, 12 cảnh AI.
+
+Chữ ảnh (thay Phần 2, phần còn lại giữ):
+- Giá: 2.100.000đ / 4.200.000đ / 7.300.000đ
+- Basic: Clip khoảng 2 phút 30, lời đọc khách đã rút gọn · Khoảng 5 chỉ số bằng biểu đồ · 2 cảnh AI, giọng đọc AI, phụ đề · Xuất Full HD · sửa 1 lần
+- Standard: Clip 3–4 phút, hỗ trợ rút gọn lời đọc · Khoảng 10 chỉ số biểu đồ động · 5 cảnh AI, giọng AI, phụ đề, nhạc nền · Xuất Full HD · sửa 2 lần
+- Premium: Clip 3–4 phút, kể chuyện theo 4 phần · Khoảng 16 chỉ số biểu đồ động · 12 cảnh AI, giọng AI, phụ đề, nhạc nền, hiệu ứng âm thanh · Mở/kết thiết kế riêng, Full HD · sửa 3 lần
