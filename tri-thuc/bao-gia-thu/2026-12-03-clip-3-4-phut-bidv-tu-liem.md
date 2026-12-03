@@ -3,6 +3,7 @@
 Phòng Báo giá (`tiep-nhan`) soạn 03/12/2026 theo lệnh chị. Nguồn: `D:\42.video AI\Kịch bản CLIP 3 -4 phút.docx` (~1.870 chữ). **Giá chờ chị duyệt, chưa gửi khách, chưa làm ảnh.** Chỉ ghi giá tổng, không STK.
 
 > **CHỐT THỜI LƯỢNG (03/12, chị):** cả 3 gói cùng clip **3–4 phút** (khách cần cố định). Dùng **Phần 4**; Basic sửa thành 2.300.000đ.
+> **ĐỔI DẠNG (03/12, chị):** clip **trình chiếu (slide) + giọng đọc AI**. Dùng **Phần 5** (thay Phần 3–4).
 > **BẢN GIẢM GIÁ (03/12, chị bảo mắc):** dùng **Phần 3** ở cuối (giảm khoảng 1 triệu mỗi gói bằng cách giảm phạm vi). Giá và chữ ảnh ở Phần 1–2 chỉ để tham khảo.
 
 ## Phần 1 · Phân tích nội bộ (KHÔNG đưa lên ảnh)
@@ -97,3 +98,33 @@ Standard 4.200.000đ và Premium 7.300.000đ giữ nguyên (đã 3–4 phút). C
 - Giá **2.300.000đ** (lãi 24,0%, hơi dưới 25%); nếu muốn lãi ≥ 25%: 2.400.000đ (lãi 27,2%).
 - Chữ ảnh Basic Tích 1: "Clip 3–4 phút, lời đọc khách đã rút gọn sẵn". Giá: 2.300.000đ / 4.200.000đ / 7.300.000đ.
 - Khác biệt giữa gói là số chỉ số, cảnh AI, hiệu ứng, mở/kết; không khác thời lượng.
+
+## Phần 5 · Clip trình chiếu (slide) có giọng đọc AI, 3–4 phút (chị bảo 03/12)
+
+Dạng slide động theo nội dung kịch bản, giọng đọc AI, phụ đề; ít cảnh AI nên rẻ hơn dạng motion. Cả 3 gói cùng 3–4 phút.
+
+| Giờ | Basic | Standard | Premium |
+|---|---|---|---|
+| Đọc kịch bản, chia slide (Std/Pre: rút gọn lời đọc) | 1,5 | 3 | 4 |
+| Thiết kế slide (khoảng 10 / 14 / 18 slide) | 4 | 6 | 9 |
+| Biểu đồ, số liệu (5 / 10 / 16 chỉ số) | 2 | 4 | 6 |
+| Hình AI minh hoạ (0 / 3 / 8 cảnh) | 0 | 1,5 | 5 |
+| Giọng đọc AI, phụ đề, soát số liệu | 3 | 3,5 | 4 |
+| Chuyển động, nhạc, xuất file | 3 | 5 | 8 |
+| Mở/kết thiết kế riêng | – | – | 2 |
+| Kiểm tra, công sửa | 1,5 | 3 | 5 |
+| **Tổng** | **15** | **26** | **43** |
+
+| Gói | Công cụ AI (giọng + hình) | Vận hành | Chi phí | Giá | Lãi thực |
+|---|---|---|---|---|---|
+| Basic | 30.000 | 15% | 1.242.000 | **1.700.000đ** | 26,9% |
+| Standard | 100.000 | 20% | 2.304.000 | **3.100.000đ** | 25,7% |
+| Premium | 250.000 | 25% | 4.075.000 | **5.500.000đ** | 25,9% |
+
+Giả định: khách đưa lời đọc rút gọn (Basic); số liệu khách chịu trách nhiệm; công cụ AI và thời gian 2–3 / 3–5 / 5–7 ngày là giả định.
+
+Chữ ảnh: nhãn CLIP TRÌNH CHIẾU · Mô tả "Clip trình chiếu 3–4 phút, giọng đọc AI, dựng từ kịch bản của đơn vị"
+- Basic 1.700.000đ: Khoảng 10 slide theo mẫu · 5 chỉ số bằng biểu đồ · Giọng đọc AI, phụ đề · Full HD · sửa 1 lần
+- Standard 3.100.000đ (GÓI ĐỀ XUẤT): Khoảng 14 slide, hỗ trợ rút gọn lời đọc · 10 chỉ số biểu đồ động · 3 hình AI, giọng AI, phụ đề, nhạc nền · Full HD · sửa 2 lần
+- Premium 5.500.000đ: Khoảng 18 slide thiết kế riêng · 16 chỉ số biểu đồ động · 8 hình AI, giọng AI, phụ đề, nhạc nền, hiệu ứng âm thanh · Mở/kết riêng, Full HD · sửa 3 lần
+- Lưu ý giữ như Phần 2 (thêm: slide in giấy tính riêng).
