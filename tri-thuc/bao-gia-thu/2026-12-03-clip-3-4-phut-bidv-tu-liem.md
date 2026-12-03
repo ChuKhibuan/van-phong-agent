@@ -2,6 +2,7 @@
 
 Phòng Báo giá (`tiep-nhan`) soạn 03/12/2026 theo lệnh chị. Nguồn: `D:\42.video AI\Kịch bản CLIP 3 -4 phút.docx` (~1.870 chữ). **Giá chờ chị duyệt, chưa gửi khách, chưa làm ảnh.** Chỉ ghi giá tổng, không STK.
 
+> **CHỐT THỜI LƯỢNG (03/12, chị):** cả 3 gói cùng clip **3–4 phút** (khách cần cố định). Dùng **Phần 4**; Basic sửa thành 2.300.000đ.
 > **BẢN GIẢM GIÁ (03/12, chị bảo mắc):** dùng **Phần 3** ở cuối (giảm khoảng 1 triệu mỗi gói bằng cách giảm phạm vi). Giá và chữ ảnh ở Phần 1–2 chỉ để tham khảo.
 
 ## Phần 1 · Phân tích nội bộ (KHÔNG đưa lên ảnh)
@@ -88,3 +89,11 @@ Chữ ảnh (thay Phần 2, phần còn lại giữ):
 - Basic: Clip khoảng 2 phút 30, lời đọc khách đã rút gọn · Khoảng 5 chỉ số bằng biểu đồ · 2 cảnh AI, giọng đọc AI, phụ đề · Xuất Full HD · sửa 1 lần
 - Standard: Clip 3–4 phút, hỗ trợ rút gọn lời đọc · Khoảng 10 chỉ số biểu đồ động · 5 cảnh AI, giọng AI, phụ đề, nhạc nền · Xuất Full HD · sửa 2 lần
 - Premium: Clip 3–4 phút, kể chuyện theo 4 phần · Khoảng 16 chỉ số biểu đồ động · 12 cảnh AI, giọng AI, phụ đề, nhạc nền, hiệu ứng âm thanh · Mở/kết thiết kế riêng, Full HD · sửa 3 lần
+
+## Phần 4 · Thời lượng cố định 3–4 phút cho cả 3 gói (chị bảo 03/12)
+
+Standard 4.200.000đ và Premium 7.300.000đ giữ nguyên (đã 3–4 phút). Chỉ Basic đổi từ "khoảng 2 phút 30" sang 3–4 phút:
+- Giờ Basic: đọc 1,5 · khung mẫu 2,5 · biểu đồ 5 chỉ số 3,5 · 2 cảnh AI 1 · giọng + phụ đề 3 · dựng 7,5 · kiểm sửa 2 = **21 giờ**; AI 50.000; vận hành 15% → chi phí 1.748.000.
+- Giá **2.300.000đ** (lãi 24,0%, hơi dưới 25%); nếu muốn lãi ≥ 25%: 2.400.000đ (lãi 27,2%).
+- Chữ ảnh Basic Tích 1: "Clip 3–4 phút, lời đọc khách đã rút gọn sẵn". Giá: 2.300.000đ / 4.200.000đ / 7.300.000đ.
+- Khác biệt giữa gói là số chỉ số, cảnh AI, hiệu ứng, mở/kết; không khác thời lượng.
