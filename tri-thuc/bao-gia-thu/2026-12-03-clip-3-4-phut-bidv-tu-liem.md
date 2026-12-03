@@ -2,6 +2,8 @@
 
 Phòng Báo giá (`tiep-nhan`) soạn 03/12/2026 theo lệnh chị. Nguồn: `D:\42.video AI\Kịch bản CLIP 3 -4 phút.docx` (~1.870 chữ). **Giá chờ chị duyệt, chưa gửi khách, chưa làm ảnh.** Chỉ ghi giá tổng, không STK.
 
+> **CHỊ ĐÃ DUYỆT (03/12/2026, "Duyệt hết"):** Phần 5 — 1.700.000 / 3.100.000 / 5.500.000đ; ảnh đã qua QA. Chưa gửi khách khi chị chưa giao người gửi.
+
 > **CHỐT THỜI LƯỢNG (03/12, chị):** cả 3 gói cùng clip **3–4 phút** (khách cần cố định). Dùng **Phần 4**; Basic sửa thành 2.300.000đ.
 > **ĐỔI DẠNG (03/12, chị):** clip **trình chiếu (slide) + giọng đọc AI**. Dùng **Phần 5** (thay Phần 3–4).
 > **BẢN GIẢM GIÁ (03/12, chị bảo mắc):** dùng **Phần 3** ở cuối (giảm khoảng 1 triệu mỗi gói bằng cách giảm phạm vi). Giá và chữ ảnh ở Phần 1–2 chỉ để tham khảo.
