@@ -16,5 +16,9 @@ Bộ não đọc file này khi chủ hỏi "còn việc gì dở", "hôm qua là
 - (từ 30/11) **Chrome xin quyền facebook.com / Zalo mất kết nối** · Đăng bài, Giao hàng, Sales: chờ chị cho phép luôn và đăng nhập lại extension Claude.
 - (từ 30/11) **Quà Tết 5 bài/ngày 01–12/12** · Đăng bài: 15 nhóm đã vào; Mũi 1 xem khách đến 07/12 rồi đo.
 - (từ 01/12) **Khách Zalo xin mẫu poster 01/12** · Giao hàng: chưa có link mẫu poster, chờ chị chọn mẫu gửi khách (Board `waiting` 10:33).
-- (từ 02/12) **Video giới thiệu 7 phút và clip làm bánh flan** · Dựng: nháp chờ chị duyệt (Board `waiting`: video 7 phút nháp 4 lúc 23:55 ngày 02/12; clip flan nháp 1 lúc 23:09 ngày 01/12).
+- (từ 01/12) **Clip làm bánh flan** · Dựng: nháp 1 chờ chị duyệt (Board `waiting` 23:09 ngày 01/12, chưa có dòng mới).
 - (từ 02/12) **Bài nhóm đăng bù 02/12** · Đăng bài: kiểm nhóm 1464077797002969 chờ duyệt, xác minh 30 bài.
+- (từ 03/12) **Báo giá clip trình chiếu 3–4 phút** · Giao hàng: chị đã duyệt Phần 5 (ảnh qua QA), chờ chị giao người gửi khách; khách mới còn thiếu ngân sách/mục đích (Board `waiting` 09:32). Chi tiết: `tri-thuc/bao-gia-thu/2026-12-03-clip-3-4-phut-bidv-tu-liem.md`.
+- (từ 03/12) **Tin mời làm Editor/portfolio trên Zalo** · Giao hàng: chị quyết có gửi portfolio không (Board `waiting` 09:29).
+- (từ 03/12) **Bài D1–D10 dịch vụ** · Đăng bài: xác minh 10 nhóm, D2, D3, D4, D6 có dấu hiệu chờ duyệt.
+- (từ 03/12) **Video giới thiệu khách 1tr4** · Dựng: nháp 7 chờ chị duyệt (thay dòng video 7 phút 02/12).
