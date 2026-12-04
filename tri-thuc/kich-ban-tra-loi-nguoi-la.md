@@ -18,7 +18,7 @@ Trạng thái: **chị đã duyệt 19/11/2026** (chị sửa câu nào thì ghi
 ## Nguyên tắc
 - Ghi mỗi tin đã gửi vào tab `Nhap_tin` (trang_thai `da_gui`) để chị theo dõi.
 - Khách cũ / khách quen: chị tự lo, không soạn. Tên có chữ "CTV": bỏ qua.
-- Xưng em. Gọi anh hay chị: xem **tên và ảnh đại diện/trang cá nhân Zalo** của khách để đoán giới tính. **Tên và ảnh đại diện đã rõ là nữ (hoặc nam) thì gọi luôn chị (anh), KHÔNG hỏi lại** (chị dặn 20/11/2026, khách xin mẫu 20/11). Chỉ khi thật sự không đoán được (tên trung tính, không có ảnh mặt) mới hỏi lịch sự ngay tin đầu, ví dụ "Dạ em xin phép hỏi mình là anh hay chị để em tiện xưng hô ạ?" (chị dặn 19/11/2026). Ngắn, 0–2 emoji, một tin một mục đích, hỏi tối đa 2–3 câu một lượt, không hỏi lại điều khách đã nói.
+- **Xưng hô với khách mới (chị dặn 04/12/2026, thay các quy tắc 19/11 và 20/11):** xưng **"bên em"** (hoặc "em"), gọi khách là **"mình"**. KHÔNG hỏi anh hay chị, không đoán giới tính để gọi anh/chị. Khách đã tự xưng (anh, chị, cô…) thì cứ gọi theo khách. Ngắn, 0–2 emoji, một tin một mục đích, hỏi tối đa 2–3 câu một lượt, không hỏi lại điều khách đã nói.
 - Không báo giá con số khi chưa có báo giá đã duyệt; không gửi số tài khoản; không hứa deadline; không nhận video bất kỳ là sản phẩm của VÍT MEDIA.
 - Số liên hệ duy nhất: Zalo/📞 0945 115 516.
 - Đọc hội thoại: đọc chữ xong phải **chụp màn hình đoạn cuối** để thấy ảnh (bill, mẫu, file) — đọc chữ không thấy ảnh.
@@ -26,7 +26,7 @@ Trạng thái: **chị đã duyệt 19/11/2026** (chị sửa câu nào thì ghi
 (Các mẫu dưới có emoji để tham khảo giọng; khi gõ thật trên Zalo web thì bỏ emoji.)
 
 ## 1. Khách chỉ chào ("Hi", "Alo", "Chào shop", gửi sticker)
-> Xin chào anh/chị ạ 😊 Em bên VÍT Media.
+> Xin chào mình ạ 😊 Bên em là VÍT Media.
 > Hiện bên em cung cấp các dịch vụ:
 > 🎬 Edit video TikTok, YouTube, vlog, video doanh nghiệp
 > 🤖 Sản xuất video AI theo yêu cầu
@@ -81,7 +81,7 @@ Câu hỏi mẫu (chọn cái còn thiếu):
 - **Học sinh, sinh viên**: "Dạ bên em có phương án hợp ngân sách cho học sinh – sinh viên ạ 😊 Mình gửi em nội dung và mẫu mình cần để em tư vấn nhé."
 - **Cần gấp**: "Dạ mình cần hoàn thành trước ngày/giờ nào ạ? Em kiểm tra lịch bên em rồi xác nhận lại với mình ngay nhé." (không hứa trước)
 - **Muốn xem sản phẩm mẫu**: "Dạ mình muốn xem mẫu video AI hay mẫu edit từ footage ạ? Em gửi mình mẫu phù hợp nhé." → ghi "Cần chị chọn mẫu gửi khách".
-- **Xin số Zalo / số điện thoại**: "Dạ anh/chị liên hệ Zalo bên em qua số 0945 115 516 nhé ạ 😊"
+- **Xin số Zalo / số điện thoại**: "Dạ mình liên hệ Zalo bên em qua số 0945 115 516 nhé ạ 😊"
 - **Khách gửi file/mẫu không kèm lời**: "Dạ em nhận được rồi ạ. Mình muốn bên em làm theo mẫu này đúng không ạ? Mình cho em xin thêm thời lượng/số lượng mình cần nhé."
 - **Khách hỏi đặt cọc, thanh toán**: không soạn số tài khoản → ghi "Cần chị xác nhận phạm vi và gửi thông tin thanh toán".
 
