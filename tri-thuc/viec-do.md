@@ -22,3 +22,5 @@ Bộ não đọc file này khi chủ hỏi "còn việc gì dở", "hôm qua là
 - (từ 03/12) **Tin mời làm Editor/portfolio trên Zalo** · Giao hàng: chị quyết có gửi portfolio không (Board `waiting` 09:29).
 - (từ 03/12) **Bài D1–D10 dịch vụ** · Đăng bài: xác minh 10 nhóm, D2, D3, D4, D6 có dấu hiệu chờ duyệt.
 - (từ 03/12) **Video giới thiệu khách 1tr4** · Dựng: nháp 7 chờ chị duyệt (thay dòng video 7 phút 02/12).
+- (từ 04/12) **Khách video ~100 con bò quay thật 1 tiếng** · Giao hàng: chờ khách trả lời footage và ngân sách, chị theo tiếp (Board `waiting` 10:07).
+- (từ 04/12) **Đăng nhóm chiều 04/12 chưa chạy** · Đăng bài: Chrome kẹt quyền web.facebook.com, danh sách dự kiến ở `nhom-facebook.md`.
