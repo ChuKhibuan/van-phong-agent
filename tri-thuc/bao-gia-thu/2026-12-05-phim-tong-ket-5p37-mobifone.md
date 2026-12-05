@@ -46,3 +46,10 @@ Giá trên 1,5 triệu: chị quyết. Giá sau mã giảm (nếu có) không d�
 - Số lần sửa áp dụng cho chữ, nhịp dựng, nhạc, màu; đổi nội dung hoặc làm lại đồ hoạ đã duyệt tính riêng.
 - Quay thêm, giọng người thật, bản tiếng Anh: báo giá riêng.
 - Nếu phát sinh chỉnh sửa thêm chi tiết AI hoặc chi tiết ngoài sẽ tính thêm phí sau.
+
+## Phần 3 · Bản thêm gói tiết kiệm 3.800.000đ (chị bảo 05/12): không sửa, không giọng đọc AI
+
+Bản ảnh thứ hai = 3 gói ở Phần 2 + thêm **GÓI TIẾT KIỆM 3.800.000đ** (cột bên trái Basic, tổng 4 cột). Giá 3 gói kia giữ 4.500.000 / 6.500.000 / 9.000.000đ.
+- Giờ: Basic 38 giờ − giọng AI 1,5 − công sửa 3 = 33,5 giờ; công cụ AI 100.000; vận hành 20% → chi phí 2.934.000; giá 3.800.000đ, **lãi 22,8%** (dưới 25% vì chị muốn giảm; vẫn trên chi phí). Chị quyết.
+- Chữ ảnh: Định vị "TIẾT KIỆM – GỌN NHẸ". Tích 1: Dựng 5 phút 37 giây từ footage và hình ảnh thực tế · Tích 2: Chữ trên nền đồ hoạ mẫu, tiêu đề phần · Tích 3: Phụ đề, nhạc nền (không gồm giọng đọc AI; đơn vị tự cung cấp file giọng nếu cần) · Tích 4: Chỉnh màu cơ bản, xuất Full HD · Đáy: **Không gồm chỉnh sửa** (giao 1 bản; lỗi kỹ thuật của bên em sửa miễn phí, đổi theo ý tính riêng).
+- Lưu ý thêm: Gói tiết kiệm không gồm chỉnh sửa theo ý; muốn sửa chọn gói từ Basic trở lên. Không ghi chữ "ưu đãi".
