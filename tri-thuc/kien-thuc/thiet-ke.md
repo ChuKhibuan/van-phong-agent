@@ -12,6 +12,7 @@ Bảng màu, font, mẫu thumbnail/ảnh bìa, logo.
 - (15/11/2026) Bố cục bảng giá VÍT MEDIA đầy đủ ở `vit-media/dinh-gia.md` mục VII: ngang ~16:9, 4 khu (header, 3 cột, thông tin thực hiện, lưu ý); 3 cột cao bằng nhau; Standard viền xanh sáng, ô giá nền xanh chữ trắng, nhãn "GÓI ĐỀ XUẤT" hoặc "PHÙ HỢP NHẤT" (không ghi "được chọn nhiều nhất"); mỗi cột 4–6 quyền lợi cụ thể; chỉ dùng dấu check tròn xanh nhỏ; xuất PNG chất lượng cao.
 
 ## Bài học từ việc thật
+- (05/12/2026 · việc thật) Ảnh báo giá phim tổng kết 5p37 làm 2 lần trong sáng (Phần 2: 3 gói; Phần 3: thêm cột Gói Tiết kiệm bên trái Basic, tổng 4 cột), mỗi lần ghi Board số Phần dùng và chuyển QA. Báo giá đổi phạm vi trong ngày thì dựng từ phần/commit mới nhất; ghi `phong` trên Board bằng id `thiet-ke` (hai dòng 17:24 và 17:30 ghi "Thiết kế", dễ lệch khi lọc theo phòng).
 - (03/12/2026 · QA qua, chị duyệt) Ảnh báo giá clip trình chiếu dựng từ Phần 5 (phần mới nhất sau 3 lần đổi trong ngày) qua QA, chị duyệt cùng báo giá; ảnh vuông dịch vụ cho bài nhóm (clip trình chiếu / slide giọng AI) cũng làm trong ngày. Báo giá đổi nhiều lần thì chỉ dựng ảnh sau khi file có banner chốt.
 - (24/11/2026 · QA đạt ngay lần đầu) Ảnh báo giá CV dựng từ commit chữ mới nhất (c04afb7), lưu `thiet-ke-bai-dang\bao-gia-cv`; cách đọc commit trước khi dựng giúp không bị trả lại. Lặp lại cách này.
 - (23/11/2026 · QA trả lại ảnh báo giá Reel) Trước khi dựng ảnh báo giá, mở bản chữ mới nhất của file Báo giá (`git log` file đó) và ghi commit nguồn vào Board; ảnh làm từ chữ cũ (số giây, số ngày giao, thiếu khói/tone màu) bị QA trả. Chị sửa số lần sửa/phí phát sinh thì sửa ảnh đúng chữ đó, không tự thêm bớt.
@@ -24,6 +25,7 @@ Bảng màu, font, mẫu thumbnail/ảnh bìa, logo.
 - (15/11/2026 · deck VinFast HRM) Phong cách "tạp chí xanh" chủ thích: nền trắng/xanh rất nhạt #F5F8FF, mảng xanh chéo #2A4FD8 + dải mờ #A9BEFF (opacity 0.6), gạch dưới tiêu đề, nhãn chương xanh, slide kết nền xanh chữ trắng. Luôn sửa trên bản sao, giữ nguyên bản gốc.
 
 ## Nhận từ phòng khác
+- (05/12/2026 · từ tiep-nhan) Báo giá phim tổng kết 5p37: bản thêm Gói Tiết kiệm đặt ở Phần 3 file `2026-12-05-phim-tong-ket-5p37-mobifone.md`; có thêm bản 3 gói theo mẫu clip tổng kết ở file riêng cùng ngày, cần chị chọn bản trước khi dựng ảnh mới.
 - (28/11/2026 · từ tiep-nhan) Báo giá có banner `ĐÃ ĐỔI PHẠM VI` ở đầu file thì dựng ảnh từ phần mới nhất (Phần 3 với video thuyết trình nhóm thuyết trình 28/11), không dùng chữ ở phần cũ; chờ chị duyệt giá rồi mới dựng.
 <!-- Điều phòng trước trong chuỗi đã học mà phòng này cần. Mỗi dòng: - (dd/mm/yyyy · từ <phòng>) nội dung -->
 - (15/11/2026 · chủ dặn) Kịch bản làm xong thì chuyển thẳng sang phòng này kèm phiếu bàn giao (`kho/quy-trinh.md`); chữ Kịch bản đã chốt (hook, tiêu đề, chữ trên ảnh, caption) dùng nguyên văn.

@@ -14,6 +14,7 @@ Chuỗi: **Báo giá → Thiết kế → QA → Giao hàng & CSKH**. Mỗi phò
 5. Khung **LƯU Ý** 4 gạch đầu dòng: phạm vi giá áp dụng, khách cung cấp gì, chưa bao gồm gì, báo giá riêng khi nào; thêm dòng "chỉnh sửa thêm chi tiết AI/ngoài phạm vi tính phí sau" (chị dặn 23/11).
 
 ## Từng phòng
+- **Báo giá khi chị đổi cấu trúc hoặc thêm gói** (05/12): chị chỉ "theo bản này" thì giữ cấu trúc mẫu đó và nêu lý do chênh giá so với bản trước; thêm gói tiết kiệm thì ghi cái bị bỏ (sửa, giọng AI), lãi thực và để chị quyết. Hai bản song song: banner đầu file nói bản nào chờ chị chọn.
 - **Báo giá**: tính 3 gói theo `vit-media/dinh-gia.md` + `kien-thuc/tiep-nhan.md`; viết đủ chữ cho mọi ô của mẫu. Trước đó xin đủ thông tin qua CSKH, xác định đúng đối tượng khách (HS-SV / cá nhân / doanh nghiệp), chưa chắc thì hỏi chị (`dinh-gia.md` mục XIII). Không ghi STK. Con số là đề xuất, chị duyệt.
 - **Thiết kế**: trước khi dựng đọc bản chữ mới nhất của file Báo giá và ghi mã commit nguồn vào Board (23/11: ảnh làm từ chữ cũ bị QA trả); dựng đúng bố cục mẫu, đúng logo, màu, Zalo 0945 115 516 nếu có chỗ; xuất PNG.
 - **QA**: đối chiếu từng dòng với commit mới nhất của file Báo giá; so với mẫu và `vit-media/dinh-gia.md` mục IX (đủ 3 gói, phép tính khớp, số lần sửa, chữ đọc được trên điện thoại); đạt thì ghi `waiting` chờ chị duyệt.
