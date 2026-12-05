@@ -26,5 +26,5 @@ Bộ não đọc file này khi chủ hỏi "còn việc gì dở", "hôm qua là
 - (từ 04/12) **Đăng nhóm chiều 04/12 chưa chạy** · Đăng bài: Chrome kẹt quyền web.facebook.com, danh sách dự kiến ở `nhom-facebook.md`.
 - (từ 05/12) **Báo giá phim tổng kết 5p37 (doanh nghiệp lớn)** · Báo giá/Thiết kế: chờ chị chọn bản giá (3 gói 4,5/6,5/9tr + Gói Tiết kiệm 3,8tr, hoặc 3 gói theo mẫu 5,5/7,6/11,3tr); chưa gửi khách. Chi tiết: `tri-thuc/bao-gia-thu/2026-12-05-*`.
 - (từ 05/12) **Khách chờ báo giá phim màn hình 5p37** · Giao hàng: chị đã nhắn khách 09:23, chờ chị gửi giá (Board `waiting` 09:32).
-- (từ 05/12) **Clip BIDV Từ Liêm v2** · Thiết kế → Dựng: chờ chị duyệt, Dựng chỉnh tiếp (Board 17:24, 17:30).
+- (từ 05/12) **Clip ngân hàng Từ Liêm v2** · Thiết kế → Dựng: chờ chị duyệt, Dựng chỉnh tiếp (Board 17:24, 17:30).
 - (từ 05/12) **Đăng nhóm chiều 05/12** · Đăng bài: Board không có dòng đăng nhóm chiều, kiểm đã chạy chưa, chưa chạy thì bù.
