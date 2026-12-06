@@ -12,6 +12,7 @@ Bảng màu, font, mẫu thumbnail/ảnh bìa, logo.
 - (15/11/2026) Bố cục bảng giá VÍT MEDIA đầy đủ ở `vit-media/dinh-gia.md` mục VII: ngang ~16:9, 4 khu (header, 3 cột, thông tin thực hiện, lưu ý); 3 cột cao bằng nhau; Standard viền xanh sáng, ô giá nền xanh chữ trắng, nhãn "GÓI ĐỀ XUẤT" hoặc "PHÙ HỢP NHẤT" (không ghi "được chọn nhiều nhất"); mỗi cột 4–6 quyền lợi cụ thể; chỉ dùng dấu check tròn xanh nhỏ; xuất PNG chất lượng cao.
 
 ## Bài học từ việc thật
+- (06/12/2026 · tổng kết khách tuần) Khách xin mẫu poster phải chờ 5 ngày vì CSKH không có link mẫu, chờ chị chọn. Cần sẵn bộ 3–5 mẫu poster đã qua QA (link Drive) để CSKH gửi trong ngày; chị duyệt bộ mẫu một lần.
 - (05/12/2026 · việc thật) Ảnh báo giá phim tổng kết 5p37 làm 2 lần trong sáng (Phần 2: 3 gói; Phần 3: thêm cột Gói Tiết kiệm bên trái Basic, tổng 4 cột), mỗi lần ghi Board số Phần dùng và chuyển QA. Báo giá đổi phạm vi trong ngày thì dựng từ phần/commit mới nhất; ghi `phong` trên Board bằng id `thiet-ke` (hai dòng 17:24 và 17:30 ghi "Thiết kế", dễ lệch khi lọc theo phòng).
 - (03/12/2026 · QA qua, chị duyệt) Ảnh báo giá clip trình chiếu dựng từ Phần 5 (phần mới nhất sau 3 lần đổi trong ngày) qua QA, chị duyệt cùng báo giá; ảnh vuông dịch vụ cho bài nhóm (clip trình chiếu / slide giọng AI) cũng làm trong ngày. Báo giá đổi nhiều lần thì chỉ dựng ảnh sau khi file có banner chốt.
 - (24/11/2026 · QA đạt ngay lần đầu) Ảnh báo giá CV dựng từ commit chữ mới nhất (c04afb7), lưu `thiet-ke-bai-dang\bao-gia-cv`; cách đọc commit trước khi dựng giúp không bị trả lại. Lặp lại cách này.
