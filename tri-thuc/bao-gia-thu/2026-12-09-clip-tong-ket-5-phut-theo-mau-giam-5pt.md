@@ -23,4 +23,7 @@ Cách tính: giữ cấu trúc mẫu, thời lượng 5,0 phút (từ bản 5 ph
 
 Giá sau giảm vẫn cao hơn chi phí, lãi khoảng 21%, thấp hơn mức 25% mục tiêu vì chị muốn giảm. Giá trên 1,5 triệu: chị quyết.
 
-Chữ ảnh: giữ như mẫu, đổi: "Clip 5 phút" (cả 3 gói cùng thời lượng), cảnh AI 7 / 12 – 14 / 18, giá 4.850.000 / 6.750.000 / 9.900.000đ, sửa 1 / 1 / 3 lần như mẫu, thời gian 3 – 7 ngày tuỳ gói (giả định). Không ghi chữ "ưu đãi" trừ khi chị muốn đánh dấu giảm 5%.
+Chữ ảnh: giữ như mẫu, đổi: "Clip 5 phút" (cả 3 gói cùng thời lượng), cảnh AI 7 / 12 – 14 / 18, giá 4.850.000 / 6.750.000 / 9.900.000đ, sửa **1 / 2 / 3 lần** (chị đổi Standard thành 2 lần, 09/12, theo Thiết kế báo), thời gian 3 – 7 ngày tuỳ gói (giả định). Không ghi chữ "ưu đãi" trừ khi chị muốn đánh dấu giảm 5%.
+
+## Cập nhật 09/12: Standard sửa 2 lần (chị đổi, Thiết kế báo; ảnh đã sửa)
+Sửa 1 / 2 / 3 lần. Công sửa Standard tăng 1 giờ: 55,5 giờ, chi phí 5.418.750đ; giá giữ **6.750.000đ**, lãi thực còn **19,7%** (dưới 25%). Basic 4.850.000đ (21,4%) và Premium 9.900.000đ (21,3%) giữ nguyên. Giá do chị quyết; nếu muốn lãi cao hơn thì Standard 7.100.000đ (giá đủ).
