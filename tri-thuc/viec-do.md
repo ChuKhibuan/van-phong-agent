@@ -28,3 +28,4 @@ Bộ não đọc file này khi chủ hỏi "còn việc gì dở", "hôm qua là
 - (từ 05/12) **Khách chờ báo giá phim màn hình 5p37** · Giao hàng: chị đã nhắn khách 09:23, chờ chị gửi giá (Board `waiting` 09:32).
 - (từ 05/12) **Clip ngân hàng Từ Liêm v2** · Thiết kế → Dựng: chờ chị duyệt, Dựng chỉnh tiếp (Board 17:24, 17:30).
 - (từ 05/12) **Đăng nhóm chiều 05/12** · Đăng bài: Board không có dòng đăng nhóm chiều, kiểm đã chạy chưa, chưa chạy thì bù.
+- (từ 09/12) **Đăng bài 07–09/12** · Đăng bài: Board không có dòng đăng nhóm từ 07/12 (dừng vì Chrome xin quyền), kiểm đã đăng bù chưa và Page 08/12 12:00 đã lên đúng giờ.
