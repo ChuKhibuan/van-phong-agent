@@ -2,6 +2,7 @@
 
 Phòng Báo giá (`tiep-nhan`) soạn 09/12/2026 theo lệnh chị: khách là **công ty vừa và nhỏ**, video 5 phút, Basic khoảng 1,5 triệu, các gói còn lại em tự điều chỉnh, **2 gói đầu sửa 1 lần**. Em hiểu là clip tổng kết/giới thiệu từ hình ảnh, video khách có sẵn + cảnh AI bổ sung (bố cục mẫu clip tổng kết). **Chờ chị duyệt, chưa làm ảnh.** Ảnh chỉ ghi giá tổng, không STK.
 
+> **CẬP NHẬT (09/12, chị):** Standard sửa **2 lần** (sửa 1 / 2 / 3 lần). Xem mục cuối.
 ## Phần 1 · Phân tích nội bộ (KHÔNG đưa lên ảnh)
 - Khách doanh nghiệp vừa và nhỏ: ngân sách vừa phải, cần rõ ràng, nhanh → **giảm phạm vi ở gói thấp**, không giảm giá trên cùng phạm vi.
 - Basic 1,5tr chỉ đủ cắt ghép footage khách đã chọn sẵn, chữ trên mẫu, nhạc nền, ít cảnh AI, không giọng đọc AI.
@@ -43,7 +44,7 @@ Sửa: 1 / 1 / 3 lần. Giá trên 1,5 triệu (Standard, Premium): chị quyế
 | Tích 2 | 2 cảnh AI cho mở đầu và kết | 6 cảnh AI cho mở đầu, chuyển cảnh và minh hoạ | 12 cảnh AI, chuyển động đồng bộ phong cách doanh nghiệp |
 | Tích 3 | Chữ, logo doanh nghiệp, nhạc nền | Chữ, số liệu, logo, nhạc nền, giọng đọc AI | Số liệu động, motion chữ, giọng đọc AI, hiệu ứng âm thanh |
 | Tích 4 | Chỉnh màu cơ bản, xuất Full HD | Chỉnh màu, âm thanh, xuất Full HD | Mở / kết thiết kế riêng, hậu kỳ chi tiết, xuất Full HD |
-| Đáy | Số lần chỉnh sửa: 1 lần | Số lần chỉnh sửa: 1 lần | Số lần chỉnh sửa: 3 lần |
+| Đáy | Số lần chỉnh sửa: 1 lần | Số lần chỉnh sửa: 2 lần | Số lần chỉnh sửa: 3 lần |
 
 **3 ô:** Dựng từ tư liệu của khách (hình ảnh, video, logo, nội dung do khách cung cấp) · Chất lượng xuất file: Full HD (1080p) · Thời gian thực hiện: 2 – 7 ngày tuỳ gói, sau khi nhận đủ tư liệu
 **LƯU Ý:**
@@ -52,3 +53,6 @@ Sửa: 1 / 1 / 3 lần. Giá trên 1,5 triệu (Standard, Premium): chị quyế
 - Số lần sửa áp dụng cho hậu kỳ (chữ, nhạc, nhịp dựng, màu); đổi lớn nội dung hoặc tạo lại cảnh AI đã duyệt tính riêng.
 - Báo giá riêng nếu cần viết kịch bản, quay thêm, lồng tiếng người thật, thêm thời lượng hoặc xuất nhiều tỷ lệ khung hình.
 - Nếu phát sinh chỉnh sửa thêm chi tiết AI hoặc chi tiết ngoài sẽ tính thêm phí sau.
+
+## Cập nhật 09/12: Standard sửa 2 lần (chị bảo)
+Công sửa Standard tăng 1 giờ: 23 giờ, chi phí 2.112.000đ; giá giữ **2.700.000đ**, lãi thực còn **21,8%** (dưới 25%). Basic 1.500.000đ và Premium 4.800.000đ giữ nguyên. Nếu muốn lãi ~25%: Standard 2.800.000đ (lãi 24,6%). Chị quyết.
