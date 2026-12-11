@@ -42,3 +42,4 @@
 | 05/12/2026 | Nâng cấp hằng ngày: phim tổng kết 5p37 đổi giá 3 lần (đơn giá phút nội bộ, theo mẫu, thêm Gói Tiết kiệm) → giữ cấu trúc mẫu, banner chọn bản; ghi `phong` bằng id; cmt dạo lượt 0 bài vẫn ghi `done`, ghi sổ Cmt_dao ngay; nhận bàn giao Dựng đọc script trước | tiep-nhan, thiet-ke, dung, giao-hang, dang-bai, sales |
 | 09/12/2026 | Nâng cấp hằng ngày: chỉ có cmt dạo 3 lượt (2/5/5 bình luận); sáng sớm cmt bài mình trước, trưa/chiều ưu tiên bài khách, Chrome kết nối lại | sales |
 | 10/12/2026 | Nâng cấp hằng ngày: cmt dạo 3 lượt (4/4/4) — cmt bản có tên khi khách đăng 2 nhóm, bỏ bài đòi báo giá dưới bình luận, regex không dùng `ebook` trần; ảnh báo giá ghi số lần sửa từng gói | sales, thiet-ke |
+| 11/12/2026 | Nâng cấp hằng ngày: cmt dạo 2 lượt (3/3), bỏ nhóm cấm tự quảng bá và bài "không cọc"; Chrome kẹt quyền facebook.com (14:37), Board không có dòng đăng nhóm từ 07/12, đăng bù 20 bài chia 2 đợt | sales, dang-bai |

@@ -30,3 +30,4 @@ Bộ não đọc file này khi chủ hỏi "còn việc gì dở", "hôm qua là
 - (từ 05/12) **Đăng nhóm chiều 05/12** · Đăng bài: Board không có dòng đăng nhóm chiều, kiểm đã chạy chưa, chưa chạy thì bù.
 - (từ 09/12) **Đăng bài 07–09/12** · Đăng bài: Board không có dòng đăng nhóm từ 07/12 (dừng vì Chrome xin quyền), kiểm đã đăng bù chưa và Page 08/12 12:00 đã lên đúng giờ.
 - (từ 09/12) **Ảnh báo giá Clip tổng kết DN 5 phút và Video 5 phút DN vừa và nhỏ** · Thiết kế → QA: 2 ảnh (1 bản sửa) đã chuyển QA tối 09/12 (Board 20:58–21:06), chờ QA/chị duyệt.
+- (từ 11/12) **Đăng nhóm bù 11/12 đợt 2** · Đăng bài: đợt 1 xong 10/10 lúc 15:33, đợt 2 (10 bài) chưa có dòng kết thúc trên Board; kiểm đã chạy chưa và ghi kết quả.
