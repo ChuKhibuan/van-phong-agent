@@ -112,7 +112,7 @@
 - ✅ chuyendoisodoanhnghiepai · Chuyển đổi số doanh nghiệp SME · 1K · 9 (đã lên thẳng)
 - ✅ 1520701439751936 · Chủ Doanh Nghiệp VN | AI & Tự Động Hoá · 2K · 31
 - ✅ clbdoanhnghieptre · Hợp Tác & Nhượng Quyền - Hội DN Trẻ · 126K · 60
-- ✅ 2080844132495123 · Hỗ Trợ Thành Lập Doanh Nghiệp · 41K · 79
+- ⛔ 2080844132495123 · Hỗ Trợ Thành Lập Doanh Nghiệp · 41K · 79 (11/12: không còn ô đăng)
 - ⛔ 507198864403865 · NHÓM BÍNH DẦN 1986 KINH DOANH · 58K · 77 (bị gỡ 20/11)
 - ✅ 301418383296490 · CỘNG ĐỒNG DOANH NGHIỆP · 24K · 89
 - ✅ 1577172422889600 · Hiệp hội doanh nghiệp vừa và nhỏ · 79K · 294
@@ -120,7 +120,8 @@
 - ⏳ 1747827395441261 · Quà tặng doanh nghiệp - Giỏ Quà Tết · 302K · 555 (30/11 share bài Page chờ duyệt)
 - ✅ Quà tặng tốt nghiệp, quà tặng sự kiện (chưa có mã, thấy trong hộp "Chia sẻ lên nhóm" của Page) · 30/11 share bài Page lên thẳng
 - ✅ 1123827865589021 · Quà tặng 20/10, 8/3, 20/11 · 25K · 391 (01/12 không thấy trong hộp "Chia sẻ lên nhóm" của Page khi tìm "Quà tặng")
-- ✅ Hội Quà tặng Doanh Nghiệp - Quà tặng Cao cấp (chưa có mã, thấy trong hộp chia sẻ của Page) · 01/12 share bài Page, không thấy báo chờ
+- ✅ Quà tặng giáng sinh - Quà tặng học sinh, thầy cô - Quà tặng doanh nghiệp (chưa có mã, thấy trong hộp chia sẻ của Page khi tìm "Quà tặng") · 11/12 share bài Page, không thấy báo chờ
+- ✅ Hội Quà tặng Doanh Nghiệp - Quà tặng Cao cấp (chưa có mã, thấy trong hộp chia sẻ của Page, tìm "Cao cấp") · 01/12, 11/12 share bài Page, không thấy báo chờ
 - ⚠️ 304899715525052 · Giúp Nhau Khởi Nghiệp & Hợp Tác · 16K · 122
 - ⚠️ 141688767751097 · Khởi Nghiệp & Nhượng quyền F&B · 83K · 63
 - 🔻 393110223866580 · Tìm Bạn Khởi Nghiệp - Kết Nối Ý Tưởng - Hợp Tác KD (từ chối 1 lần, thấy ở thông báo 23/11)
@@ -349,7 +350,7 @@
 - ✅ 250657204545800 · GIỎ QUÀ TẾT 2027 · 68K
 - ✅ 1744735690090272 · GIỎ QUÀ TẾT 2027 – Quà Tết, Lẵng Quà, Phụ Kiện · 52K
 - ✅ 1536803603368330 · Chuyên Sỉ Lẻ Giỏ Quà - Hộp Quà Tết · 48K
-- ✅ 504831603899555 · Quà Tặng doanh nghiệp - Giỏ quà Tết · 46K
+- ⏳ 504831603899555 · Quà Tặng doanh nghiệp - Giỏ quà Tết · 46K (11/12 Q6 chờ duyệt)
 - ✅ 521121648904723 · HỘP QUÀ TẾT 2027 · 39K
 - ✅ 758980583352283 · GIỎ QUÀ TẾT 2027 · 16K
 - ✅ 807381163380702 · Quà biếu tết - Hộp quà tết - Quà Tặng Doanh nghiệp · 13K
