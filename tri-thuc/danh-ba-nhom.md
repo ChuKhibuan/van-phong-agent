@@ -211,7 +211,7 @@
 - ⏳ cungnhauhocpowerpoint · CÙNG NHAU HỌC POWERPOINT · 850K · 0 (19/11 chờ duyệt)
 - ⛔ 4155720068032203 · NHẬN LÀM SLIDE, CANVA, PHOTOSHOP · 11K · 0 (22/11: không có ô đăng)
 - ⏳ 1815173195819041 · NHẬN LÀM SLIDE THUYẾT TRÌNH THUÊ · 17K · 32 (21/11 chờ duyệt)
-- ⚠️ nguyensang.excelonline · Thủ thuật Word, Excel, PowerPoint · 355K · 4
+- ⏳ nguyensang.excelonline · Thủ thuật Word, Excel, PowerPoint · 355K · 4 (13/12 bài mẹo slide chờ duyệt)
 - ⏳ otips · Thủ thuật Excel, Word, PowerPoint - lisp.vn · 887K · 20 (24/11 chờ duyệt)
 - ⏳ 943798678140373 · Nhận làm Slide, Canva, Elearning · 11K · 5
 - ⏳ 690961186617861 · Làm Thuê PowerPoint-Canva (giá HSSV) · 3K · 6
