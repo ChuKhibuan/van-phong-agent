@@ -44,3 +44,4 @@
 | 10/12/2026 | Nâng cấp hằng ngày: cmt dạo 3 lượt (4/4/4) — cmt bản có tên khi khách đăng 2 nhóm, bỏ bài đòi báo giá dưới bình luận, regex không dùng `ebook` trần; ảnh báo giá ghi số lần sửa từng gói | sales, thiet-ke |
 | 11/12/2026 | Nâng cấp hằng ngày: cmt dạo 2 lượt (3/3), bỏ nhóm cấm tự quảng bá và bài "không cọc"; Chrome kẹt quyền facebook.com (14:37), Board không có dòng đăng nhóm từ 07/12, đăng bù 20 bài chia 2 đợt | sales, dang-bai |
 | 12/12/2026 | Nâng cấp hằng ngày: cmt dạo 1 lượt (2 bình luận, bài mình vì không có bài khách đạt chuẩn); Chrome kẹt quyền facebook.com lặp lại (07/12, 11/12, 12/12), đăng nhóm 0/20, 12/12 là ngày cuối quà Tết nên bù Q trước | sales, dang-bai |
+| 14/12/2026 | Nâng cấp hằng ngày: Chrome không kết nối làm cmt dạo 0/5 và đăng nhóm 0/20 lúc 15:50; chị giao 30 bài nhóm + 20 chia sẻ trong chat, xong 18:10, lượt lịch cùng khung dừng để khỏi trùng | sales, dang-bai |

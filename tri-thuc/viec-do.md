@@ -30,4 +30,5 @@ Bộ não đọc file này khi chủ hỏi "còn việc gì dở", "hôm qua là
 - (từ 05/12) **Đăng nhóm chiều 05/12** · Đăng bài: Board không có dòng đăng nhóm chiều, kiểm đã chạy chưa, chưa chạy thì bù.
 - (từ 09/12) **Đăng bài 07–09/12** · Đăng bài: Board không có dòng đăng nhóm từ 07/12 (dừng vì Chrome xin quyền), kiểm đã đăng bù chưa và Page 08/12 12:00 đã lên đúng giờ.
 - (từ 09/12) **Ảnh báo giá Clip tổng kết DN 5 phút và Video 5 phút DN vừa và nhỏ** · Thiết kế → QA: 2 ảnh (1 bản sửa) đã chuyển QA tối 09/12 (Board 20:58–21:06), chờ QA/chị duyệt.
-- (từ 12/12) **Đăng nhóm bù 12/12** · Đăng bài: Chrome xin quyền facebook.com, 0/20 (Board `waiting` 16:32); chờ chị cho phép rồi bù, 5 bài quà Tết (ngày cuối) làm trước.
+- (từ 12/12) **Đăng nhóm bù 12/12** · Đăng bài: Chrome xin quyền facebook.com, 0/20 (Board `waiting` 16:32); kiểm đã bù chưa (14/12 đã đủ 30/30 + 20/20 theo chị giao).
+- (từ 14/12) **Bài nhóm 14/12 chờ duyệt / bị gỡ** · Đăng bài: kiểm NotebookLM, 324594693833754, VyhuuCTV chờ duyệt; Claude-Codex và Chợ Phụ Kiện Trang Trí Tết bị admin gỡ (đánh 🔻 trong danh-ba-nhom).
