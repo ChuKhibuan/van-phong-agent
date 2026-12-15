@@ -33,12 +33,12 @@
 - ✅ 1613552523431575 · Grok Việt Nam · 17K · 13
 - ⏳ 2171395259866737 · Đế Chế AI | Cinematic AI · 28K · 24 (19/11 chờ duyệt)
 - ⛔ vieclamitcnttvietnam · Việc Làm AI · 109K · 23 (20/11: không có ô đăng)
-- ✅ 2700193050346256 · Claude - Codex - Grok - AI Agent VN · 56K · 23
+- 🔻 2700193050346256 · Claude - Codex - Grok - AI Agent VN · 56K · 23 (14/12: admin gỡ một bài của Page)
 - ⛔ groupaivietnam · Cộng đồng AI Việt Nam (Grok, ChatGPT, Gemini…) · 315K · 17 (từ chối 1 lần: bài 19/11 bù; 01/12 thông báo admin gỡ thêm một bài của Page)
 - ⛔ 808925604828645 · KOL AI GO GLOBAL · 30K · 37 (30/11: không xem được nhóm)
 - ✅ vinhomesoceanparkofficialhdmb · Tự Học AI - Chia sẻ kiến thức · 26K · 35
 - ⏳ 1342038416404962 · Chưa Biết AI Nhưng Thích Kinh Doanh Online · 346K · 21 (20/11 chờ duyệt)
-- ⚠️ aithatdecongdongaivietnam · AI THẬT DỄ · 60K · 31
+- ⏳ aithatdecongdongaivietnam · AI THẬT DỄ · 60K · 31 (15/12 share bài Page chờ duyệt)
 - ⚠️ 2371265913321399 · Cộng đồng YuKi Art · 26K · 91
 - ⚠️ 30899055246406204 · AI GenArt Hub VN · 6K · 101
 - ⚠️ 844059378165127 · Học Viện Kiếm Tiền Với Video AI · 32K · 28
@@ -117,7 +117,7 @@
 - ✅ 301418383296490 · CỘNG ĐỒNG DOANH NGHIỆP · 24K · 89
 - ✅ 1577172422889600 · Hiệp hội doanh nghiệp vừa và nhỏ · 79K · 294
 - ⏳ 314520652889581 · HCM - SME · 29K · 15 (bài 19/11 đã duyệt) (30/11 Mũi 1 chờ duyệt)
-- ⏳ 1747827395441261 · Quà tặng doanh nghiệp - Giỏ Quà Tết · 302K · 555 (30/11 share bài Page chờ duyệt)
+- ⛔ 1747827395441261 · Quà tặng doanh nghiệp - Giỏ Quà Tết · 302K · 555 (30/11 share bài Page chờ duyệt) (15/12: admin gỡ bài của Page)
 - ✅ Quà tặng tốt nghiệp, quà tặng sự kiện (chưa có mã, thấy trong hộp "Chia sẻ lên nhóm" của Page) · 30/11 share bài Page lên thẳng
 - ✅ 1123827865589021 · Quà tặng 20/10, 8/3, 20/11 · 25K · 391 (01/12 không thấy trong hộp "Chia sẻ lên nhóm" của Page khi tìm "Quà tặng")
 - ✅ Quà tặng giáng sinh - Quà tặng học sinh, thầy cô - Quà tặng doanh nghiệp (chưa có mã, thấy trong hộp chia sẻ của Page khi tìm "Quà tặng") · 11/12 share bài Page, không thấy báo chờ
@@ -181,7 +181,7 @@
 - ⚠️ 241637907698474 · CĐ Thiết Kế Đồ Họa · 50K · 15
 - ⚠️ designer.congdongdesign · Cộng Đồng Thiết Kế · 350K · 34
 - ⏳ hosonanglucchuyennghiep · Thiết Kế Hồ Sơ Năng Lực · 43K · 10 (có luật riêng cho đơn vị dịch vụ) (22/11 chờ duyệt)
-- ⚠️ inphuduong · Hội In Ấn Quảng Cáo Hải Phòng · 7K · 37
+- ⏳ inphuduong · Hội In Ấn Quảng Cáo Hải Phòng · 7K · 37 (15/12 chờ duyệt)
 - ⏳ fbhocvalamdesigner · Học và Làm Designer · 127K · 2 (cấm QC khoá học, dịch vụ thì được; 19/11 chờ duyệt, nhóm duyệt người mới)
 - ⏳ 1878147789180050 · CỘNG ĐỒNG IN ẤN VN · 539K · 177 (KHÔNG chèn link zalo/tiktok/page/nhóm) (22/11 chờ duyệt)
 - ⏳ tuyendungdesignvietnam · Hội thiết kế dạo · 32K · 20
@@ -274,6 +274,7 @@
 - ⏳ 3105314469798239 · Tuyển Dụng Content Marketing - Media · 130K · 139 (30/11 Mũi 1 chờ duyệt)
 - ⚠️ topcv · CĐ Marketing – IT – Design – Freelancer · 37K · 7 (QC & bán dịch vụ cần admin chấp thuận)
 - ⚠️ vieclamdigital · Việc làm digital marketing · 111K · 68
+- ✅ 1065938271047206 · Việc làm Digital Marketing (SEO, Content, Social Media, Optimize, Video...) (chưa quét luật; 15/12 share bài Page lên thẳng)
 - ⏳ 253796501153947 · Việc làm MARKETING HN · 191K · 77
 - ⏳ 653257616287859 · Gen Z - Việc làm Marketing · 60K · 148
 - ⏳ 770908207532649 · Việc Làm Marketing Media HP · 26K · 1
@@ -300,7 +301,7 @@
 - ✅ 409631138611816 · Tuyển dụng MEDIA · 84K · 48
 - ✅ 410034718617787 · Tuyển Dụng MEDIA (Editor, Cameraman) · 91K · 33
 - ⛔ 619211998270062 · Chợ Jobs Editor · 119K · 77 (21/11: không có ô đăng)
-- ✅ 1464077797002969 · Tuyển dụng Quay - Dựng - Design · 95K · 26 (bài chờ đã được duyệt, thông báo 01/12)
+- ⏳ 1464077797002969 · Tuyển dụng Quay - Dựng - Design · 95K · 26 (bài chờ đã được duyệt, thông báo 01/12) (15/12 chờ duyệt)
 - ✅ vieclam.chupanh.quayphim · Photographer/Cameraman/Editor · 98K · 8
 - ⚠️ 2452930614860706 · Việc làm Thiết kế - Freelancer · 14K · 12
 - ⚠️ 1571445866449596 · VIỆC LÀM VIDEO EDITOR · 13K · 24 (có mục "Bán hàng" trong luật)
@@ -343,12 +344,12 @@
 - ⏳ 1962169268048304 · GIỎ QUÀ TẾT 2027 · 335K (admin ưu tiên duyệt bài khách tìm hàng; 01/12 Q1 chờ duyệt)
 - ⛔ 339912475635265 · Giỏ Quà Tết - Hộp Quà Tết 2027 · 156K (01/12 admin gỡ bài Q4 ngay sau khi đăng)
 - ✅ 1014706703309025 · GIỎ QUÀ TẾT SỈ & LẺ 2027 · 120K
-- ✅ 1905849669840132 · Chợ Phụ Kiện Trang Trí Tết - Giỏ Quà Tết · 104K
+- 🔻 1905849669840132 · Chợ Phụ Kiện Trang Trí Tết - Giỏ Quà Tết · 104K (14/12: admin gỡ một bài của Page)
 - ✅ 197102605851181 · SỈ LẺ GIỎ QUÀ TẾT · 103K
 - ✅ xuongsileaodai · QUÀ TẾT - QUÀ TẶNG DOANH NGHIỆP · 100K
 - ✅ 550523795874972 · Chuyên Sỉ Lẻ Giỏ Quà - Hộp Quà Tết 2027 · 98K
 - ✅ 250657204545800 · GIỎ QUÀ TẾT 2027 · 68K
-- ✅ 1744735690090272 · GIỎ QUÀ TẾT 2027 – Quà Tết, Lẵng Quà, Phụ Kiện · 52K
+- 🔻 1744735690090272 · GIỎ QUÀ TẾT 2027 – Quà Tết, Lẵng Quà, Phụ Kiện · 52K (15/12: bài chia sẻ bị gỡ ngay)
 - ✅ 1536803603368330 · Chuyên Sỉ Lẻ Giỏ Quà - Hộp Quà Tết · 48K
 - ⏳ 504831603899555 · Quà Tặng doanh nghiệp - Giỏ quà Tết · 46K (11/12 Q6 chờ duyệt)
 - ✅ 521121648904723 · HỘP QUÀ TẾT 2027 · 39K
