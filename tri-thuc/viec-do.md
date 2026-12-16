@@ -32,4 +32,5 @@ Bộ não đọc file này khi chủ hỏi "còn việc gì dở", "hôm qua là
 - (từ 09/12) **Ảnh báo giá Clip tổng kết DN 5 phút và Video 5 phút DN vừa và nhỏ** · Thiết kế → QA: 2 ảnh (1 bản sửa) đã chuyển QA tối 09/12 (Board 20:58–21:06), chờ QA/chị duyệt.
 - (từ 12/12) **Đăng nhóm bù 12/12** · Đăng bài: Chrome xin quyền facebook.com, 0/20 (Board `waiting` 16:32); kiểm đã bù chưa (14/12 đã đủ 30/30 + 20/20 theo chị giao).
 - (từ 14/12) **Bài nhóm 14/12 chờ duyệt / bị gỡ** · Đăng bài: kiểm NotebookLM, 324594693833754, VyhuuCTV chờ duyệt; Claude-Codex và Chợ Phụ Kiện Trang Trí Tết bị admin gỡ (đánh 🔻 trong danh-ba-nhom).
-- (từ 15/12) **Chờ chị quyết chia sẻ Page 15/12** · Đăng bài: gỡ bài Noel nhầm ở nhóm Cô Dâu Sắp Cưới Hải Phòng không, làm nốt 5 lượt không (Board `waiting` 17:30); bổ sung câu dẫn cho 2 bài thiếu; kiểm 3 bài chờ duyệt phiên lịch 15/12.
+- (từ 15/12) **Chia sẻ Page 15/12 còn dở** · Đăng bài: bài Noel nhầm đã gỡ (16/12); còn chia sẻ trùng Việc làm Thiết kế - Freelancer, 5 lượt chưa làm (chị chưa quyết), bổ sung câu dẫn 2 bài, kiểm 3 bài chờ duyệt phiên lịch 15/12.
+- (từ 16/12) **Đăng nhóm sáng 16/12** · Đăng bài: Board có `working` 09:41 nhưng không có dòng kết; kiểm đã đăng xong chưa.
