@@ -12,6 +12,10 @@ Bảng màu, font, mẫu thumbnail/ảnh bìa, logo.
 - (15/11/2026) Bố cục bảng giá VÍT MEDIA đầy đủ ở `vit-media/dinh-gia.md` mục VII: ngang ~16:9, 4 khu (header, 3 cột, thông tin thực hiện, lưu ý); 3 cột cao bằng nhau; Standard viền xanh sáng, ô giá nền xanh chữ trắng, nhãn "GÓI ĐỀ XUẤT" hoặc "PHÙ HỢP NHẤT" (không ghi "được chọn nhiều nhất"); mỗi cột 4–6 quyền lợi cụ thể; chỉ dùng dấu check tròn xanh nhỏ; xuất PNG chất lượng cao.
 
 ## Bài học từ việc thật
+- (17/12/2026 · chị sửa) Ảnh bảng giá báo giá TAV phim 20 năm: chị yêu cầu dựng lại theo mẫu TVC 5 phút (nền sáng) sau khi bản đầu đã QA đạt. Chị nêu mẫu nào thì bám mẫu đó, hỏi/đọc mẫu trước khi dựng; dựng lại theo mẫu sáng đó.
+- (17/12/2026 · QA trả lại) Ảnh tư liệu khách có tên/logo bên thứ ba hoặc không phải của khách (thiệp, ảnh sự kiện công ty khác): làm mờ hoặc bỏ, thay ảnh có logo của chính khách; QA đã trả lại một vòng vì lỗi này.
+- (17/12/2026 · việc thật) Ấn phẩm Tết VÍT làm 2 bản trong chiều (bản 2 lịch bóc, sát bố cục mẫu chị gửi), mỗi bản đều qua QA rồi mới trình chị. Chị gửi mẫu bố cục thì bám sát mẫu (khác bài Page tự do ở dòng 18/11); ghi Board từng bản `cho_qa` → `cho_chi_duyet`.
+- (17/12/2026 · việc thật) Đề xuất khách dạng PDF: tách 3 bản Basic/Standard/Premium thay vì một bản chung, thêm trang hình theo lời bài hát/12 giá trị; chưa chốt nhạc thì ghi rõ cần chốt bản nhạc trước khi gửi khách.
 - (13/12/2026 · tổng kết khách tuần) Bộ 3–5 mẫu poster qua QA (giao 06/12) chưa có, khách poster chờ từ 01/12. Làm bộ mẫu này trước các ảnh mới để CSKH gửi khách trong ngày.
 - (09/12/2026 · chị sửa, việc thật) Tối 09/12 làm 2 ảnh báo giá 3 gói (Clip tổng kết DN 5 phút, sửa 1 lần; Video 5 phút DN vừa và nhỏ) theo mẫu có sẵn, chuyển QA. Ảnh Clip tổng kết phải sửa ngay một lần vì chị yêu cầu gói Standard sửa 2 lần: mỗi gói phải ghi rõ số lần sửa miễn phí trên ảnh (ảnh sau ghi sửa 1/2/3). Trước khi dựng, hỏi/đọc bản chữ báo giá để có đủ số lần sửa từng gói.
 - (06/12/2026 · tổng kết khách tuần) Khách xin mẫu poster phải chờ 5 ngày vì CSKH không có link mẫu, chờ chị chọn. Cần sẵn bộ 3–5 mẫu poster đã qua QA (link Drive) để CSKH gửi trong ngày; chị duyệt bộ mẫu một lần.

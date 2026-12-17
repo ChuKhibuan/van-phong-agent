@@ -34,3 +34,6 @@ Bộ não đọc file này khi chủ hỏi "còn việc gì dở", "hôm qua là
 - (từ 14/12) **Bài nhóm 14/12 chờ duyệt / bị gỡ** · Đăng bài: kiểm NotebookLM, 324594693833754, VyhuuCTV chờ duyệt; Claude-Codex và Chợ Phụ Kiện Trang Trí Tết bị admin gỡ (đánh 🔻 trong danh-ba-nhom).
 - (từ 15/12) **Chia sẻ Page 15/12 còn dở** · Đăng bài: bài Noel nhầm đã gỡ (16/12); còn chia sẻ trùng Việc làm Thiết kế - Freelancer, 5 lượt chưa làm (chị chưa quyết), bổ sung câu dẫn 2 bài, kiểm 3 bài chờ duyệt phiên lịch 15/12.
 - (từ 16/12) **Đăng nhóm sáng 16/12** · Đăng bài: Board có `working` 09:41 nhưng không có dòng kết; kiểm đã đăng xong chưa.
+- (từ 17/12) **Phim 20 năm TAV** · Báo giá/Thiết kế: 3 gói + 3 PDF + ảnh bảng giá QA đạt, chờ chị duyệt giá và chốt nhạc, voice-over, tư liệu, ngày YEP; chưa gửi khách (`tri-thuc/bao-gia-thu/2026-12-17-thach-anh-vang-20-nam.md`).
+- (từ 17/12) **Ấn phẩm Tết VÍT bản 2 (lịch bóc)** · Thiết kế: QA đạt, chờ chị duyệt (Board `cho_chi_duyet` 16:26).
+- (từ 17/12) **Bài nhóm 17/12 chờ duyệt** · Đăng bài: 7/30 bài có dấu hiệu chờ duyệt, chưa xác minh từng nhóm.
