@@ -48,3 +48,4 @@
 | 15/12/2026 | Nâng cấp hằng ngày: cmt dạo 16:05 (3 bình luận, 1 bài trùng To Be O); chị giao 30 lượt chia sẻ trùng phiên lịch → trùng 6 nhóm, chọn nhóm sai, mất câu dẫn | sales, dang-bai |
 | 16/12/2026 | Nâng cấp hằng ngày: cmt dạo 3 lượt (3/5/4 bình luận); chị đồng ý gỡ bài Noel nhầm nhóm (đã xoá), lượt đăng nhóm sáng 16/12 thiếu dòng đóng | sales, dang-bai |
 | 17/12/2026 | Nâng cấp hằng ngày: cmt dạo 3 lượt (5/3/3 bình luận); chị giao 30 bài nhóm 15:00, đủ 30/30; báo giá + đề xuất TAV phim 20 năm (3 gói, 3 PDF, ảnh bảng giá dựng lại theo mẫu sáng); ấn phẩm Tết VÍT 2 bản | sales, dang-bai, kich-ban, tiep-nhan, thiet-ke |
+| 18/12/2026 | Nâng cấp hằng ngày: cmt dạo 5 lượt (13 bình luận, các lý do bỏ bài); Page hẹn ≤29 ngày nên bài Tết 02/02/2027 hẹn việc tự chạy 05/01, bài quá giờ đổi sang 19/12; đăng nhóm bù đợt 2 thiếu dòng kết | sales, dang-bai |

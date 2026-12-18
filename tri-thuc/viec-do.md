@@ -37,3 +37,7 @@ Bộ não đọc file này khi chủ hỏi "còn việc gì dở", "hôm qua là
 - (từ 17/12) **Phim 20 năm TAV** · Báo giá/Thiết kế: 3 gói + 3 PDF + ảnh bảng giá QA đạt, chờ chị duyệt giá và chốt nhạc, voice-over, tư liệu, ngày YEP; chưa gửi khách (`tri-thuc/bao-gia-thu/2026-12-17-thach-anh-vang-20-nam.md`).
 - (từ 17/12) **Ấn phẩm Tết VÍT bản 2 (lịch bóc)** · Thiết kế: QA đạt, chờ chị duyệt (Board `cho_chi_duyet` 16:26).
 - (từ 17/12) **Bài nhóm 17/12 chờ duyệt** · Đăng bài: 7/30 bài có dấu hiệu chờ duyệt, chưa xác minh từng nhóm.
+- (từ 18/12) **Đăng nhóm bù 18/12 đợt 2** · Đăng bài: Board có đợt 1 10/10 (15:25), chưa có dòng kết đợt 2; kiểm đã chạy chưa và bài chờ duyệt.
+- (từ 18/12) **Ảnh Tết Đinh Mùi 02/02/2027** · Đăng bài: chờ hẹn việc tự chạy 05/01/2027 09:00 để lên lịch Page (Meta ≤ 29 ngày); cần máy, app, Chrome mở sáng hôm đó.
+- (từ 18/12) **Bài Page 10, 12, 14, 16/12** · Đăng bài: chị chưa chốt, chưa làm.
+- (từ 18/12) **Nhóm 698627857697532** · Đăng bài: admin gỡ bài, đánh 🔻 trong danh bạ nhóm.
