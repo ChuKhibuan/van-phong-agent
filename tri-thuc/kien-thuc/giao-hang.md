@@ -27,6 +27,9 @@ Cách gửi file, số lần chỉnh sửa miễn phí, mẫu tin nhắc thanh t
 
 - (24/11/2026 · chị dặn) Sáng 24/11/2026 không check Zalo khách lạ (nghỉ một lần, đã thêm dòng vào lịch chính). Từ 25/11 trực 8:00–10:30 như thường.
 
+## Nhận từ phòng khác
+- (19/12/2026 · từ sales) Khách nhắn Page Vít media (chuông thông báo) mà Bán hàng không mở hộp thư: kiểm hộp thư Page, trả lời theo `kich-ban-tra-loi-nguoi-la.md`; khách đang có người bên mình nhắn thì không nhắn chồng.
+
 ## Bài học từ việc thật
 - (13/12/2026 · tổng kết khách tuần) Tuần 07–13/12 CSKH ghi nhận 0 khách (Nhap_tin, Board trống) trong khi tab Khách lẻ có 4 đơn mới và có 3 bộ báo giá DN: lịch Zalo sáng chỉ chạy đúng khung 2/7 ngày (máy bật sau 11h, lượt muộn dừng ngay). Lượt trực chạy muộn vẫn đọc Zalo 1 lần và ghi Board "Zalo DD/MM: N khách lạ, trực muộn HH:MM"; mỗi tối ghi Nhap_tin cả khách chị nhắn trực tiếp (tên Zalo, nhu cầu, nguồn, kết quả), không ghi SĐT/STK.
 - (06/12/2026 · tổng kết khách tuần) Tuần 30/11–06/12: 6 khách liên hệ, 1 cọc (17%). Một khách video dài bị hỏi lại cùng câu "có footage chưa" 3 lần trong 4 tin rồi im: câu khách chưa trả lời chỉ nhắc lại 1 lần; ca lạ/khó sau 2 lượt hỏi thì chuyển Báo giá đưa khoảng giá + 2 phương án. Vẫn chưa có dòng Board "Zalo DD/MM: N khách lạ, có/không trực được" mỗi ngày (tuần thứ 3 nhắc) và chưa ghi nguồn khách (group FB/bài nhóm/cmt/Page) trong Nhap_tin.
