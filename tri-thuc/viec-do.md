@@ -41,5 +41,6 @@ Bộ não đọc file này khi chủ hỏi "còn việc gì dở", "hôm qua là
 - (từ 18/12) **Ảnh Tết Đinh Mùi 02/02/2027** · Đăng bài: chờ hẹn việc tự chạy 05/01/2027 09:00 để lên lịch Page (Meta ≤ 29 ngày); cần máy, app, Chrome mở sáng hôm đó.
 - (từ 18/12) **Bài Page 10, 12, 14, 16/12** · Đăng bài: chị chưa chốt, chưa làm.
 - (từ 18/12) **Nhóm 698627857697532** · Đăng bài: admin gỡ bài, đánh 🔻 trong danh bạ nhóm.
-- (từ 19/12) **Khách nhắn Page Vít media muốn thuê edit video + 1 tin mới** · Giao hàng: chưa ai mở hộp thư/trả lời (2 dòng Board `waiting` hôm nay); khách đang có người bên mình nhắn thì không nhắn chồng.
+- (từ 19/12) **Khách nhắn Page Vít media muốn thuê edit video + 1 tin mới + 1 khách để lại số 21/12** · Giao hàng: chưa ai mở hộp thư/trả lời (Board `waiting` 19/12, 21/12 15:26 và 17:00); khách đang có người bên mình nhắn thì không nhắn chồng.
 - (từ 19/12) **Recap 'QUAY NHIỀU MÀ KHÔNG DỰNG KỊP?' 19/12 12:00** · Đăng bài: kiểm bài lên đúng giờ chưa.
+- (từ 21/12) **Page 01/01 08:30, 02/01 19:30, 03/01 08:30** · Đăng bài: kiểm bài lên đúng giờ.
