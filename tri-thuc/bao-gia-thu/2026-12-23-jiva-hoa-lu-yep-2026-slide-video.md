@@ -2,6 +2,8 @@
 
 Phòng Báo giá (`tiep-nhan`) soạn 23/12/2026. Lệnh chị (qua phiên chính): video 15 phút + slide; **Gói Tiết kiệm** chị chốt giá **100.000đ/phút video, 10.000đ/trang slide**; Basic và Premium em tự soạn, cao dần; gửi Thiết kế làm ảnh bảng giá + 1 PDF đề xuất phương án chi tiết. Nguồn: `D:\TIMELINE YEP 2026_JIVA HOA LU.pdf` (bản "(1)" giống hệt, cùng 130.204 byte và mã kiểm: là bản trùng). **Chờ chị duyệt, không gửi khách.** Ảnh và PDF chỉ ghi giá tổng, không STK.
 
+> **CHỊ ĐÃ DUYỆT GIÁ (23/12/2026, "Duyệt giá"):** Tiết kiệm 1.950.000 / Basic 5.200.000 / Premium 11.100.000đ. Số trang slide (ước tính 45) chị chưa chốt; chưa gửi khách.
+
 ## Phần 1 · Phân tích nội bộ (KHÔNG đưa lên ảnh/PDF)
 - Tư liệu khách chỉ là **timeline chương trình YEP** (đón khách và Reflection Wall → Leading with Heart khai mạc → video "Jiva – In the Making" → Department Showdown → Dinner → Awards & Appreciation → Mini Games → Closing → Lucky Draw). Không có kịch bản video, tư liệu hình, số phòng ban, danh sách giải. Video "tổng hợp hình ảnh, khoảnh khắc và dấu ấn trong hành trình 2026" do khách đưa tư liệu.
 - **Số trang slide chưa có.** Em ước tính khoảng **45 trang** theo chương trình: chào mừng/Reflection Wall 3 · khai mạc 3 · tiêu đề video 1 · Department Showdown khoảng 10 (giả định 8 phòng/bộ phận) · Dinner 1 · Awards khoảng 11 (Showdown, 5 giải cá nhân, Leadership Excellence, Cheering) · 3 mini game khoảng 9 · Closing 2 · Lucky Draw khoảng 5 · cảm ơn 1. **Chị chốt số trang thật.**
