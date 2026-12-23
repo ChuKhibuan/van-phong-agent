@@ -32,6 +32,7 @@ Bảng màu, font, mẫu thumbnail/ảnh bìa, logo.
 - (15/11/2026 · deck VinFast HRM) Phong cách "tạp chí xanh" chủ thích: nền trắng/xanh rất nhạt #F5F8FF, mảng xanh chéo #2A4FD8 + dải mờ #A9BEFF (opacity 0.6), gạch dưới tiêu đề, nhãn chương xanh, slide kết nền xanh chữ trắng. Luôn sửa trên bản sao, giữ nguyên bản gốc.
 
 ## Nhận từ phòng khác
+- (23/12/2026 · từ tiep-nhan) Báo giá Jiva Hoa Lư YEP: chỉ lấy chữ ở Phần 2 và 3 của file báo giá; không đưa phần phân tích nội bộ (giờ, lãi) lên ảnh hay PDF; giá chị đã duyệt, số trang slide ước tính và chưa gửi khách.
 - (05/12/2026 · từ tiep-nhan) Báo giá phim tổng kết 5p37: bản thêm Gói Tiết kiệm đặt ở Phần 3 file `2026-12-05-phim-tong-ket-5p37-mobifone.md`; có thêm bản 3 gói theo mẫu clip tổng kết ở file riêng cùng ngày, cần chị chọn bản trước khi dựng ảnh mới.
 - (28/11/2026 · từ tiep-nhan) Báo giá có banner `ĐÃ ĐỔI PHẠM VI` ở đầu file thì dựng ảnh từ phần mới nhất (Phần 3 với video thuyết trình nhóm thuyết trình 28/11), không dùng chữ ở phần cũ; chờ chị duyệt giá rồi mới dựng.
 <!-- Điều phòng trước trong chuỗi đã học mà phòng này cần. Mỗi dòng: - (dd/mm/yyyy · từ <phòng>) nội dung -->

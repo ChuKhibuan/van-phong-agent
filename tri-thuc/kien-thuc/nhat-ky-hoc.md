@@ -51,3 +51,4 @@
 | 18/12/2026 | Nâng cấp hằng ngày: cmt dạo 5 lượt (13 bình luận, các lý do bỏ bài); Page hẹn ≤29 ngày nên bài Tết 02/02/2027 hẹn việc tự chạy 05/01, bài quá giờ đổi sang 19/12; đăng nhóm bù đợt 2 thiếu dòng kết | sales, dang-bai |
 | 19/12/2026 | Nâng cấp hằng ngày: cmt dạo 6 lượt (24 bình luận), gửi lệch giờ để giữ trần 5/giờ; 2 tin khách nhắn Page chờ CSKH | sales, giao-hang |
 | 21/12/2026 | Nâng cấp hằng ngày: cmt dạo 3 lượt (15 bình luận); Đăng bài lên lịch 3 bài Page 01–03/01; Sales báo 2 lần (15:26, 17:00) tin khách nhắn Page chưa đọc | sales, dang-bai, giao-hang |
+| 23/12/2026 | Nâng cấp hằng ngày: cmt dạo 10 lượt (40 bình luận); báo giá YEP Jiva 3 gói chị duyệt giá; Giao hàng báo khách Zalo nghi KYC (verify-webcam) | sales, tiep-nhan, thiet-ke, giao-hang |
