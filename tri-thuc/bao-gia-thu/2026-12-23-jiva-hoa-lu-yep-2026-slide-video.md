@@ -6,7 +6,7 @@ Phòng Báo giá (`tiep-nhan`) soạn 23/12/2026. Lệnh chị (qua phiên chín
 
 ## Phần 1 · Phân tích nội bộ (KHÔNG đưa lên ảnh/PDF)
 - Tư liệu khách chỉ là **timeline chương trình YEP** (đón khách và Reflection Wall → Leading with Heart khai mạc → video "Jiva – In the Making" → Department Showdown → Dinner → Awards & Appreciation → Mini Games → Closing → Lucky Draw). Không có kịch bản video, tư liệu hình, số phòng ban, danh sách giải. Video "tổng hợp hình ảnh, khoảnh khắc và dấu ấn trong hành trình 2026" do khách đưa tư liệu.
-- **Số trang slide chưa có.** Em ước tính khoảng **45 trang** theo chương trình: chào mừng/Reflection Wall 3 · khai mạc 3 · tiêu đề video 1 · Department Showdown khoảng 10 (giả định 8 phòng/bộ phận) · Dinner 1 · Awards khoảng 11 (Showdown, 5 giải cá nhân, Leadership Excellence, Cheering) · 3 mini game khoảng 9 · Closing 2 · Lucky Draw khoảng 5 · cảm ơn 1. **Chị chốt số trang thật.**
+- **Số trang slide chưa có.** Em ước tính khoảng **45 trang** theo chương trình: chào mừng/Reflection Wall 3 · khai mạc 3 · tiêu đề video 1 · Department Showdown khoảng 10 (giả định 8 phòng/bộ phận) · Dinner 1 · Awards khoảng 11 (Showdown, 5 giải cá nhân, Leadership Excellence, Cheering) · 3 mini game khoảng 9 · Closing 2 · Lucky Draw khoảng 4 · cảm ơn 1. **Chị chốt số trang thật.**
 - Khách doanh nghiệp, sự kiện nội bộ; giá trên 1,5 triệu (Basic, Premium, tổng Tiết kiệm): chị quyết. Mã giảm giá nếu có: tối đa 1 triệu.
 - Công thức: (giờ × 70.000 + công cụ AI) × (1 + vận hành) ÷ 0,75.
 
