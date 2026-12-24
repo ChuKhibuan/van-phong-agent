@@ -45,5 +45,6 @@ Bộ não đọc file này khi chủ hỏi "còn việc gì dở", "hôm qua là
 - (từ 19/12) **Recap 'QUAY NHIỀU MÀ KHÔNG DỰNG KỊP?' 19/12 12:00** · Đăng bài: kiểm bài lên đúng giờ chưa.
 - (từ 21/12) **Page 01/01 08:30, 02/01 19:30, 03/01 08:30** · Đăng bài: kiểm bài lên đúng giờ.
 - (từ 23/12) **Khách Zalo nghi KYC (verify-webcam)** · Giao hàng: chờ chị quyết nhận hay từ chối; không tải file.
-- (từ 23/12) **Báo giá YEP Jiva Hoa Lư** · Báo giá/Thiết kế: giá chị đã duyệt, ảnh + PDF chờ QA, số trang slide chưa chốt, chưa gửi khách.
+- (từ 23/12) **Báo giá YEP Jiva Hoa Lư** · Báo giá/Thiết kế: giá chị đã duyệt (1.950.000/5.200.000/11.100.000đ), video 15 phút "Hành trình nhìn lại", slide ~45 trang ước tính; ảnh + PDF dựng lại 24/12 15:24 chờ QA, chị chốt số trang, chưa gửi khách.
 - (từ 23/12) **Khách nhắn Page 'budget tầm 1tr'** · Giao hàng: chưa ai mở hộp thư.
+- (từ 24/12) **Khách bình luận hẹn video 3–5 phút ngày 04/01/2027 + khách nhắn Page "Là sao ạ"** · Giao hàng: Board `waiting` 24/12 15:57, kiểm hộp thư Page đã nhắn/trả lời chưa.

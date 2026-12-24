@@ -28,6 +28,7 @@ Cách gửi file, số lần chỉnh sửa miễn phí, mẫu tin nhắc thanh t
 - (24/11/2026 · chị dặn) Sáng 24/11/2026 không check Zalo khách lạ (nghỉ một lần, đã thêm dòng vào lịch chính). Từ 25/11 trực 8:00–10:30 như thường.
 
 ## Nhận từ phòng khác
+- (24/12/2026 · từ sales) Page Vít media 24/12: một khách bình luận ở bài video tổng kết năm hẹn thời lượng 3–5 phút, ngày 04/01/2027 (Page đã trả lời sẽ nhắn tin, chưa kiểm đã nhắn); một khách nhắn Page "Là sao ạ" chưa đọc. Kiểm hộp thư Page và ghi đã trả lời chưa; khách đang có người bên mình nhắn thì không nhắn chồng.
 - (21/12/2026 · từ sales) Một khách nhắn Page Vít media để lại số điện thoại (Bán hàng báo 2 lần 15:26 và 17:00, thông báo chưa đọc đến 16:50): mở hộp thư Page trước, trả lời theo `kich-ban-tra-loi-nguoi-la.md`; số khách xem trong tin gốc, không chép vào repo.
 - (19/12/2026 · từ sales) Khách nhắn Page Vít media (chuông thông báo) mà Bán hàng không mở hộp thư: kiểm hộp thư Page, trả lời theo `kich-ban-tra-loi-nguoi-la.md`; khách đang có người bên mình nhắn thì không nhắn chồng.
 

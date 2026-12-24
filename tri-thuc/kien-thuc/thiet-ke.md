@@ -12,6 +12,7 @@ Bảng màu, font, mẫu thumbnail/ảnh bìa, logo.
 - (15/11/2026) Bố cục bảng giá VÍT MEDIA đầy đủ ở `vit-media/dinh-gia.md` mục VII: ngang ~16:9, 4 khu (header, 3 cột, thông tin thực hiện, lưu ý); 3 cột cao bằng nhau; Standard viền xanh sáng, ô giá nền xanh chữ trắng, nhãn "GÓI ĐỀ XUẤT" hoặc "PHÙ HỢP NHẤT" (không ghi "được chọn nhiều nhất"); mỗi cột 4–6 quyền lợi cụ thể; chỉ dùng dấu check tròn xanh nhỏ; xuất PNG chất lượng cao.
 
 ## Bài học từ việc thật
+- (24/12/2026 · chị sửa phạm vi) Ảnh bảng giá + PDF 9 trang Jiva YEP phải dựng lại 2 lần trong chiều (15:00 theo 15 trang, 15:24 quay về ~45 trang) vì phạm vi báo giá đổi. Trước khi dựng, đọc banner `ĐÃ ĐỔI PHẠM VI`/dòng chị chốt mới nhất ở đầu file báo giá; số trang slide còn ước tính thì ghi "ước tính, chốt sau khi nhận nội dung" trên ảnh và PDF; bản cũ bỏ hẳn, không gửi QA hai bản cùng lúc.
 - (17/12/2026 · chị sửa) Ảnh bảng giá báo giá TAV phim 20 năm: chị yêu cầu dựng lại theo mẫu TVC 5 phút (nền sáng) sau khi bản đầu đã QA đạt. Chị nêu mẫu nào thì bám mẫu đó, hỏi/đọc mẫu trước khi dựng; dựng lại theo mẫu sáng đó.
 - (17/12/2026 · QA trả lại) Ảnh tư liệu khách có tên/logo bên thứ ba hoặc không phải của khách (thiệp, ảnh sự kiện công ty khác): làm mờ hoặc bỏ, thay ảnh có logo của chính khách; QA đã trả lại một vòng vì lỗi này.
 - (17/12/2026 · việc thật) Ấn phẩm Tết VÍT làm 2 bản trong chiều (bản 2 lịch bóc, sát bố cục mẫu chị gửi), mỗi bản đều qua QA rồi mới trình chị. Chị gửi mẫu bố cục thì bám sát mẫu (khác bài Page tự do ở dòng 18/11); ghi Board từng bản `cho_qa` → `cho_chi_duyet`.
@@ -32,6 +33,7 @@ Bảng màu, font, mẫu thumbnail/ảnh bìa, logo.
 - (15/11/2026 · deck VinFast HRM) Phong cách "tạp chí xanh" chủ thích: nền trắng/xanh rất nhạt #F5F8FF, mảng xanh chéo #2A4FD8 + dải mờ #A9BEFF (opacity 0.6), gạch dưới tiêu đề, nhãn chương xanh, slide kết nền xanh chữ trắng. Luôn sửa trên bản sao, giữ nguyên bản gốc.
 
 ## Nhận từ phòng khác
+- (24/12/2026 · từ tiep-nhan) Jiva YEP: slide tính theo cả chương trình ~45 trang (ước tính), video 15 phút tên "Hành trình nhìn lại"; giá chị đã duyệt Tiết kiệm 1.950.000 / Basic 5.200.000 / Premium 11.100.000đ; chưa gửi khách.
 - (23/12/2026 · từ tiep-nhan) Báo giá Jiva Hoa Lư YEP: chỉ lấy chữ ở Phần 2 và 3 của file báo giá; không đưa phần phân tích nội bộ (giờ, lãi) lên ảnh hay PDF; giá chị đã duyệt, số trang slide ước tính và chưa gửi khách.
 - (05/12/2026 · từ tiep-nhan) Báo giá phim tổng kết 5p37: bản thêm Gói Tiết kiệm đặt ở Phần 3 file `2026-12-05-phim-tong-ket-5p37-mobifone.md`; có thêm bản 3 gói theo mẫu clip tổng kết ở file riêng cùng ngày, cần chị chọn bản trước khi dựng ảnh mới.
 - (28/11/2026 · từ tiep-nhan) Báo giá có banner `ĐÃ ĐỔI PHẠM VI` ở đầu file thì dựng ảnh từ phần mới nhất (Phần 3 với video thuyết trình nhóm thuyết trình 28/11), không dùng chữ ở phần cũ; chờ chị duyệt giá rồi mới dựng.
