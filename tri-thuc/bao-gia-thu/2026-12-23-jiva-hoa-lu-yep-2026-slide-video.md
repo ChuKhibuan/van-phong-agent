@@ -2,7 +2,7 @@
 
 Phòng Báo giá (`tiep-nhan`) soạn 23/12/2026. Lệnh chị (qua phiên chính): video 15 phút + slide; **Gói Tiết kiệm** chị chốt giá **100.000đ/phút video, 10.000đ/trang slide**; Basic và Premium em tự soạn, cao dần; gửi Thiết kế làm ảnh bảng giá + 1 PDF đề xuất phương án chi tiết. Nguồn: `D:\TIMELINE YEP 2026_JIVA HOA LU.pdf` (bản "(1)" giống hệt, cùng 130.204 byte và mã kiểm: là bản trùng). **Chờ chị duyệt, không gửi khách.** Ảnh và PDF chỉ ghi giá tổng, không STK.
 
-> **CHỊ ĐÃ DUYỆT GIÁ (23/12/2026):** Tiết kiệm 1.950.000 / Basic 5.200.000 / Premium 11.100.000đ. **24/12:** từng sửa còn 15 trang "Hành trình nhìn lại" (commit a2fd66a) do hiểu sai; chị nói "SLIDE CỦA MÌNH LÀ NỘI DUNG CỦA CTRINH" (qua phiên chính) nên quay lại phạm vi cả chương trình, khoảng 45 trang (tạm tính). Chưa gửi khách.
+> **CHỊ ĐÃ DUYỆT GIÁ (23/12/2026):** Tiết kiệm 1.950.000 / Basic 5.200.000 / Premium 11.100.000đ. **24/12:** từng sửa còn 15 trang "Hành trình nhìn lại" (commit a2fd66a) do hiểu sai; chị nói "SLIDE CỦA MÌNH LÀ NỘI DUNG CỦA CTRINH" (qua phiên chính) nên quay lại phạm vi cả chương trình, khoảng 45 trang (tạm tính). Chưa gửi khách. **Chị chốt (24/12): video giữ 15 phút**, giá không đổi.
 
 ## Phần 1 · Phân tích nội bộ (KHÔNG đưa lên ảnh/PDF)
 - Tư liệu khách chỉ là **timeline chương trình YEP** (đón khách và Reflection Wall → Leading with Heart khai mạc → video "Jiva – In the Making" → Department Showdown → Dinner → Awards & Appreciation → Mini Games → Closing → Lucky Draw). Không có kịch bản video, tư liệu hình, số phòng ban, danh sách giải. Video "tổng hợp hình ảnh, khoảnh khắc và dấu ấn trong hành trình 2026" do khách đưa tư liệu.
@@ -69,6 +69,6 @@ Số giờ và công cụ AI là ước tính; thời gian giả định 3–4 /
 5. **Phân công tư liệu:** khách cung cấp ảnh, clip 2026 đã chọn, logo, danh sách giải/phòng ban, nội dung từng slide, nhạc và quyền dùng; VÍT MEDIA dựng, thiết kế slide, xuất file.
 6. **Quy trình và thời gian:** nhận tư liệu → bản nháp → góp ý → bản cuối; mốc theo ngày tiệc (chờ khách báo).
 7. **Bảng giá:** như Phần 2.
-8. **Khách cần bổ sung:** ngày tiệc, hạn giao; thời lượng video 10 hay 15 phút; số trang slide và nội dung từng phần; số phòng/bộ phận; ảnh/clip 2026 và logo, bộ nhận diện YEP; bài nhạc; tỉ lệ màn hình, thiết bị chiếu; phần Phụ lục (Mục II) về hạng mục giải thưởng mà timeline nhắc nhưng chưa gửi.
+8. **Khách cần bổ sung:** ngày tiệc, hạn giao; số trang slide và nội dung từng phần; số phòng/bộ phận; ảnh/clip 2026 và logo, bộ nhận diện YEP; bài nhạc; tỉ lệ màn hình, thiết bị chiếu; phần Phụ lục (Mục II) về hạng mục giải thưởng mà timeline nhắc nhưng chưa gửi.
 
 Phong cách PDF: chuyên nghiệp, dễ đọc, đậm nhận diện VÍT MEDIA; không ghi SĐT/địa chỉ khách.
