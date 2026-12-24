@@ -4,6 +4,8 @@ Phòng Báo giá (`tiep-nhan`) soạn 23/12/2026. Lệnh chị (qua phiên chín
 
 > **CHỊ ĐÃ DUYỆT GIÁ (23/12/2026):** Tiết kiệm 1.950.000 / Basic 5.200.000 / Premium 11.100.000đ. **24/12:** từng sửa còn 15 trang "Hành trình nhìn lại" (commit a2fd66a) do hiểu sai; chị nói "SLIDE CỦA MÌNH LÀ NỘI DUNG CỦA CTRINH" (qua phiên chính) nên quay lại phạm vi cả chương trình, khoảng 45 trang (tạm tính). Chưa gửi khách. **Chị chốt (24/12): video giữ 15 phút**, giá không đổi.
 
+> **Đổi tên video (chị yêu cầu ở phòng Thiết kế):** "Hành trình nhìn lại", thay cho "Jiva – In the Making" trong timeline của khách.
+
 ## Phần 1 · Phân tích nội bộ (KHÔNG đưa lên ảnh/PDF)
 - Tư liệu khách chỉ là **timeline chương trình YEP** (đón khách và Reflection Wall → Leading with Heart khai mạc → video "Jiva – In the Making" → Department Showdown → Dinner → Awards & Appreciation → Mini Games → Closing → Lucky Draw). Không có kịch bản video, tư liệu hình, số phòng ban, danh sách giải. Video "tổng hợp hình ảnh, khoảnh khắc và dấu ấn trong hành trình 2026" do khách đưa tư liệu.
 - **Số trang slide chưa có.** Em ước tính khoảng **45 trang** theo chương trình: chào mừng/Reflection Wall 3 · khai mạc 3 · tiêu đề video 1 · Department Showdown khoảng 10 (giả định 8 phòng/bộ phận) · Dinner 1 · Awards khoảng 11 (Showdown, 5 giải cá nhân, Leadership Excellence, Cheering) · 3 mini game khoảng 9 · Closing 2 · Lucky Draw khoảng 4 · cảm ơn 1. **Chị chốt số trang thật.**
@@ -48,7 +50,7 @@ Số giờ và công cụ AI là ước tính; thời gian giả định 3–4 /
 
 ## Phần 2 · Chữ cho ảnh bảng giá
 **Nhãn:** SLIDE + VIDEO YEP · **Tiêu đề:** BÁO GIÁ VIDEO & SLIDE TỔNG KẾT YEP 2026
-**Mô tả:** Video tổng kết 15 phút "Jiva – In the Making" và bộ slide trình chiếu cho chương trình Year End Party · **Nhãn trên Basic:** GÓI ĐỀ XUẤT (hoặc để chị chọn)
+**Mô tả:** Video tổng kết 15 phút "Hành trình nhìn lại" và bộ slide trình chiếu cho chương trình Year End Party · **Nhãn trên Basic:** GÓI ĐỀ XUẤT (hoặc để chị chọn)
 
 | | GÓI TIẾT KIỆM | GÓI BASIC | GÓI PREMIUM |
 |---|---|---|---|
@@ -63,8 +65,8 @@ Số giờ và công cụ AI là ước tính; thời gian giả định 3–4 /
 
 ## Phần 3 · Nội dung PDF đề xuất phương án chi tiết (Thiết kế dựng, tiếng Việt)
 1. **Bìa:** ĐỀ XUẤT SẢN XUẤT SLIDE VÀ VIDEO TỔNG KẾT YEP 2026 · Jiva Hoa Lư · VÍT MEDIA.
-2. **Hiểu chương trình:** timeline từ 17h00: Reflection Wall (đón khách, check-in, nhìn lại hành trình), Leading with Heart (khai mạc), video "Jiva – In the Making", Department Showdown (mỗi phòng 1 tiết mục 5–7 phút, chấm thang 100), Dinner, Awards & Appreciation (Jiva Awards 2026 gồm 5 giải cá nhân, The Leadership Excellence Award cho HOD, Cheering Award), 3 Mini Games, Closing Moment, Lucky Draw.
-3. **Hai sản phẩm:** (a) Video 15 phút "Jiva – In the Making" tái hiện trưởng thành và nỗ lực của tập thể năm 2026; (b) Bộ slide chạy xuyên chương trình (~45 trang, dự kiến bảng phân bổ ở Phần 1).
+2. **Hiểu chương trình:** timeline từ 17h00: Reflection Wall (đón khách, check-in, nhìn lại hành trình), Leading with Heart (khai mạc), video "Hành trình nhìn lại", Department Showdown (mỗi phòng 1 tiết mục 5–7 phút, chấm thang 100), Dinner, Awards & Appreciation (Jiva Awards 2026 gồm 5 giải cá nhân, The Leadership Excellence Award cho HOD, Cheering Award), 3 Mini Games, Closing Moment, Lucky Draw.
+3. **Hai sản phẩm:** (a) Video 15 phút "Hành trình nhìn lại" tái hiện trưởng thành và nỗ lực của tập thể năm 2026; (b) Bộ slide chạy xuyên chương trình (~45 trang, dự kiến bảng phân bổ ở Phần 1).
 4. **3 phương án:** so sánh Tiết kiệm / Basic / Premium từng hạng mục (như Phần 2), nêu rõ ai làm gì.
 5. **Phân công tư liệu:** khách cung cấp ảnh, clip 2026 đã chọn, logo, danh sách giải/phòng ban, nội dung từng slide, nhạc và quyền dùng; VÍT MEDIA dựng, thiết kế slide, xuất file.
 6. **Quy trình và thời gian:** nhận tư liệu → bản nháp → góp ý → bản cuối; mốc theo ngày tiệc (chờ khách báo).
