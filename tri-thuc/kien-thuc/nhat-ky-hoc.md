@@ -53,3 +53,4 @@
 | 21/12/2026 | Nâng cấp hằng ngày: cmt dạo 3 lượt (15 bình luận); Đăng bài lên lịch 3 bài Page 01–03/01; Sales báo 2 lần (15:26, 17:00) tin khách nhắn Page chưa đọc | sales, dang-bai, giao-hang |
 | 23/12/2026 | Nâng cấp hằng ngày: cmt dạo 10 lượt (40 bình luận); báo giá YEP Jiva 3 gói chị duyệt giá; Giao hàng báo khách Zalo nghi KYC (verify-webcam) | sales, tiep-nhan, thiet-ke, giao-hang |
 | 24/12/2026 | Nâng cấp hằng ngày: cmt dạo 4 lượt (18 bình luận); báo giá YEP Jiva đổi phạm vi slide 15 → ~45 trang, Thiết kế dựng lại ảnh + PDF 2 lần; 2 tin khách nhắn Page chờ CSKH | sales, tiep-nhan, thiet-ke, giao-hang |
+| 26/12/2026 | Nâng cấp hằng ngày: cmt dạo 5 lượt (23 bình luận); Đăng bài tăng cường 30 bài nhóm (23 lên/4 chờ/2 gỡ/1 từ chối); Kịch bản → Thiết kế 3 ảnh đăng nhóm; 2 tin khách Page chờ CSKH | sales, dang-bai, kich-ban, thiet-ke, giao-hang |

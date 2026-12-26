@@ -24,6 +24,7 @@ Cấu trúc kịch bản, cách viết hook, độ dài, quy tắc phụ đề (
 - (20/11/2026, chị dạy qua Giao hàng) Khi soạn tin khách VÍT MEDIA, áp dụng 6 điều chăm khách ở `chung.md` (dòng 20/11): xưng hô (chị dặn lại 04/12, thay quy tắc 20/11): khách mới xưng "bên em"/"em", gọi "mình", không hỏi anh/chị, khách tự xưng thì gọi theo khách; khách mới hỏi dịch vụ trên Zalo thì kết bạn (không kết bạn spam); khách gửi bill nói "em nhận được bill rồi", không nói đã nhận tiền; không lưu, không dùng lại STK cũ của chị; khách cũ 30 ngày không có đơn thì soạn tin hỏi thăm chờ chị duyệt; việc cần chị ghi Board `waiting` "Cần chị: …", handoff `qa`.
 
 ## Bài học từ việc thật
+- (26/12/2026 · việc lặp lại) Đăng nhóm: gửi Thiết kế đúng 3 tiêu đề ảnh và 15 bài nhóm (A/B/C x5) sang QA trong cùng lượt; Thiết kế xong đủ 3/3 ảnh nên đưa tiêu đề ngắn, rõ ý.
 - (17/12/2026 · việc thật) Kịch bản cho phim doanh nghiệp (TAV 20 năm): ghi tỷ lệ AI/thật, đưa 2 phương án, và kết bằng danh sách điều cần chị chốt (nhạc, voice-over, tư liệu, ngày chiếu) khi giao Báo giá, để báo giá không phải đoán.
 - (30/11/2026 · QA trả lại 2D) Bài theo mùa (quà Tết, Noel): câu mở không được gợi ý dịp đã qua; viết như "còn X ngày" hoặc nói việc cần chuẩn bị sớm, không hỏi "xong chưa". Chiến dịch nhiều mũi: mỗi mũi 5 bài cho 5 kiểu nhóm khác nhau, kèm ảnh riêng; bài nào có ảnh in số Zalo thì ghi chú ở phiếu để Đăng bài lọc nhóm cấm số.
 <!-- Vòng nâng cấp cuối ngày ghi vào đây. Mới nhất ở trên. Mỗi dòng: - (dd/mm/yyyy · nguồn) bài học -->

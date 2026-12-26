@@ -48,3 +48,8 @@ Bộ não đọc file này khi chủ hỏi "còn việc gì dở", "hôm qua là
 - (từ 23/12) **Báo giá YEP Jiva Hoa Lư** · Báo giá/Thiết kế: giá chị đã duyệt (1.950.000/5.200.000/11.100.000đ), video 15 phút "Hành trình nhìn lại", slide ~45 trang ước tính; ảnh + PDF dựng lại 24/12 15:24 chờ QA, chị chốt số trang, chưa gửi khách.
 - (từ 23/12) **Khách nhắn Page 'budget tầm 1tr'** · Giao hàng: chưa ai mở hộp thư.
 - (từ 24/12) **Khách bình luận hẹn video 3–5 phút ngày 04/01/2027 + khách nhắn Page "Là sao ạ"** · Giao hàng: Board `waiting` 24/12 15:57, kiểm hộp thư Page đã nhắn/trả lời chưa.
+- (từ 25/12) **Khách nhắn Page về clip 25–30s** · Giao hàng: Board `waiting` 26/12 13:09, 14:52, 15:58; chưa ai mở hộp thư.
+- (từ 26/12) **Khách 20–30 poster, đòi Hà Nội/VAT/profile** · Giao hàng: chị quyết bên mình có nhận không (Board `waiting` 15:58).
+- (từ 26/12) **3 ảnh + 15 bài đăng nhóm 26/12** · QA: chờ soát (Board `cho_qa` 14:49).
+- (từ 26/12) **Tăng cường 30 bài nhóm** · Đăng bài: 4 bài chờ duyệt, 2 bị gỡ, 1 từ chối cần kiểm và đánh 🔻.
+- (từ 20/12) **9 tin chăm khách cũ** · Giao hàng: chị duyệt tab Nhap_tin (Board `waiting` 25/12 21:16).

@@ -33,6 +33,7 @@ Bảng màu, font, mẫu thumbnail/ảnh bìa, logo.
 - (15/11/2026 · deck VinFast HRM) Phong cách "tạp chí xanh" chủ thích: nền trắng/xanh rất nhạt #F5F8FF, mảng xanh chéo #2A4FD8 + dải mờ #A9BEFF (opacity 0.6), gạch dưới tiêu đề, nhãn chương xanh, slide kết nền xanh chữ trắng. Luôn sửa trên bản sao, giữ nguyên bản gốc.
 
 ## Nhận từ phòng khác
+- (26/12/2026 · từ kich-ban) Đăng nhóm 26/12: 3 tiêu đề ảnh (video tổng kết, slide tiệc, thiết kế Tết) → 3 ảnh 1080x1350 đã dựng xong chờ QA; giữ nguyên tiêu đề Kịch bản gửi.
 - (24/12/2026 · từ tiep-nhan) Jiva YEP: slide tính theo cả chương trình ~45 trang (ước tính), video 15 phút tên "Hành trình nhìn lại"; giá chị đã duyệt Tiết kiệm 1.950.000 / Basic 5.200.000 / Premium 11.100.000đ; chưa gửi khách.
 - (23/12/2026 · từ tiep-nhan) Báo giá Jiva Hoa Lư YEP: chỉ lấy chữ ở Phần 2 và 3 của file báo giá; không đưa phần phân tích nội bộ (giờ, lãi) lên ảnh hay PDF; giá chị đã duyệt, số trang slide ước tính và chưa gửi khách.
 - (05/12/2026 · từ tiep-nhan) Báo giá phim tổng kết 5p37: bản thêm Gói Tiết kiệm đặt ở Phần 3 file `2026-12-05-phim-tong-ket-5p37-mobifone.md`; có thêm bản 3 gói theo mẫu clip tổng kết ở file riêng cùng ngày, cần chị chọn bản trước khi dựng ảnh mới.
