@@ -55,3 +55,4 @@
 | 24/12/2026 | Nâng cấp hằng ngày: cmt dạo 4 lượt (18 bình luận); báo giá YEP Jiva đổi phạm vi slide 15 → ~45 trang, Thiết kế dựng lại ảnh + PDF 2 lần; 2 tin khách nhắn Page chờ CSKH | sales, tiep-nhan, thiet-ke, giao-hang |
 | 26/12/2026 | Nâng cấp hằng ngày: cmt dạo 5 lượt (23 bình luận); Đăng bài tăng cường 30 bài nhóm (23 lên/4 chờ/2 gỡ/1 từ chối); Kịch bản → Thiết kế 3 ảnh đăng nhóm; 2 tin khách Page chờ CSKH | sales, dang-bai, kich-ban, thiet-ke, giao-hang |
 | 28/12/2026 | Nâng cấp hằng ngày: cmt dạo 10 lượt (39 bình luận), bỏ bài mồi ẩn danh; Đăng bài lên lịch 7 bài Page 04–10/01; khách làm dở hỏi tiến độ + khách đòi Hà Nội/hoá đơn lần 2 chờ chị | sales, dang-bai, giao-hang |
+| 29/12/2026 | Nâng cấp hằng ngày: cmt dạo 2 lượt chiều (7 bình luận); Kịch bản → Thiết kế ảnh video tổng kết/báo cáo cơ quan (2 bản, chờ QA) | sales, kich-ban, thiet-ke |
