@@ -55,3 +55,4 @@ Bộ não đọc file này khi chủ hỏi "còn việc gì dở", "hôm qua là
 - (từ 20/12) **9 tin chăm khách cũ** · Giao hàng: chị duyệt tab Nhap_tin (Board `waiting` 25/12 21:16).
 - (từ 28/12) **Khách làm dở hỏi tiến độ 07:47 + khách đòi Hà Nội/hoá đơn** · Giao hàng: chị trả lời/quyết (Board `waiting` 08:33 và 13:57).
 - (từ 29/12) **Video tổng kết/báo cáo cho cơ quan** · QA: soát 2 ảnh (có số / không số) + caption + 5 câu nhóm (Board `cho_qa` 18:09); chưa đăng.
+- (từ 30/12) **Phim báo cáo cơ quan (Dựng)** · QA/chị: xem phim v5 (Board `waiting` 30/12 17:55; v4 ghi 14:30).
