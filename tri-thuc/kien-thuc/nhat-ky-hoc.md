@@ -57,3 +57,4 @@
 | 28/12/2026 | Nâng cấp hằng ngày: cmt dạo 10 lượt (39 bình luận), bỏ bài mồi ẩn danh; Đăng bài lên lịch 7 bài Page 04–10/01; khách làm dở hỏi tiến độ + khách đòi Hà Nội/hoá đơn lần 2 chờ chị | sales, dang-bai, giao-hang |
 | 29/12/2026 | Nâng cấp hằng ngày: cmt dạo 2 lượt chiều (7 bình luận); Kịch bản → Thiết kế ảnh video tổng kết/báo cáo cơ quan (2 bản, chờ QA) | sales, kich-ban, thiet-ke |
 | 30/12/2026 | Nâng cấp hằng ngày: cmt dạo 6 lượt (28 bình luận); Dựng phim báo cáo cơ quan v4, v5 ghi waiting chờ QA | sales, dung |
+| 31/12/2026 | Nâng cấp hằng ngày: cmt dạo 6 lượt (18 bình luận); khách nhắn Page ~10:50 chưa ai đọc, nhắc 3 lần cho CSKH; Đăng nhóm sáng bù ghi working không có dòng kết | sales, giao-hang, dang-bai |

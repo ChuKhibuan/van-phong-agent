@@ -56,3 +56,5 @@ Bộ não đọc file này khi chủ hỏi "còn việc gì dở", "hôm qua là
 - (từ 28/12) **Khách làm dở hỏi tiến độ 07:47 + khách đòi Hà Nội/hoá đơn** · Giao hàng: chị trả lời/quyết (Board `waiting` 08:33 và 13:57).
 - (từ 29/12) **Video tổng kết/báo cáo cho cơ quan** · QA: soát 2 ảnh (có số / không số) + caption + 5 câu nhóm (Board `cho_qa` 18:09); chưa đăng.
 - (từ 30/12) **Phim báo cáo cơ quan (Dựng)** · QA/chị: xem phim v5 (Board `waiting` 30/12 17:55; v4 ghi 14:30).
+- (từ 31/12) **Khách nhắn Page ~10:50 ('độ dài 20p')** · Giao hàng: chuông chưa đọc đến 17:52, Sales nhắc 3 lần (Board `waiting` 14:53, 16:53, 17:52); chưa ai mở hộp thư.
+- (từ 31/12) **Đăng nhóm sáng (bù) 31/12** · Đăng bài: Board `working` 12:20, chưa có dòng kết; kiểm đã xong chưa và bài chờ duyệt.
