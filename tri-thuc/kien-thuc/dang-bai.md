@@ -19,6 +19,7 @@ Các kênh, lịch đăng, mẫu caption, hashtag, cách đo bài nào kéo khá
 - (15/11/2026 · chủ yêu cầu) Mọi bài sắp đăng ghi vào Notion "Lịch đăng · Văn phòng agent" theo `tri-thuc/cong-thuc/lich-dang.md`; trang web có nút 📅 Lịch đăng và 📘 Lịch Page (Meta Business Suite).
 
 ## Bài học từ việc thật
+- (01/01/2027 · việc thật, Board ghi nhận) `Chia sẻ CHÀO 2027` ghi `blocked` 16:10 ở khoảng 16/30 (phòng mình khoảng 6, người khác khoảng 10) vì Chrome treo, chưa kiểm chờ duyệt/bị gỡ. Khi Chrome treo: ghi `blocked` kèm số đã làm và phần còn lại, đưa vào việc dở; lượt sau kiểm bài đã chia sẻ trước khi làm tiếp để không trùng.
 - (31/12/2026 · việc lặp lại, Board ghi nhận) `Đăng nhóm sáng (bù) 31/12` ghi `working` 12:20 nhưng cuối ngày không có dòng `done`/`waiting` kết (lặp lại việc dở 16/12). Mỗi lượt đăng phải kết bằng một dòng `done` có số liệu (lên/chờ duyệt/bị gỡ) hoặc `waiting` nêu lý do; đầu lượt sau kiểm lượt trước đã có dòng kết chưa.
 - (28/12/2026 · việc lặp lại, Board ghi nhận) Lên lịch 7 bài Page 04–10/01, Board ghi `done` lúc 08:43. Giữ kiểu hẹn này trong cửa sổ Meta ≤ 29 ngày.
 - (26/12/2026 · chị giao trực tiếp, lặp lại cách này) Chị xác nhận đăng thêm 30 bài nhóm (2 đợt 15 bài) ngoài 9 bài sáng; Board ghi `working` nêu rõ lịch 15h đã nghỉ để không đăng chồng. Kết quả đo: 23 lên, 4 chờ duyệt, 2 bị gỡ, 1 bị từ chối; 9 bài sáng 1 bị gỡ. Nhóm gỡ/từ chối đánh 🔻 trong `danh-ba-nhom.md`. Chưa ai hỏi mua từ đợt này: ghi thẳng số này, không nói quá.

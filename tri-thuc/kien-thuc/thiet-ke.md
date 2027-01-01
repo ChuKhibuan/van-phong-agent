@@ -12,6 +12,7 @@ Bảng màu, font, mẫu thumbnail/ảnh bìa, logo.
 - (15/11/2026) Bố cục bảng giá VÍT MEDIA đầy đủ ở `vit-media/dinh-gia.md` mục VII: ngang ~16:9, 4 khu (header, 3 cột, thông tin thực hiện, lưu ý); 3 cột cao bằng nhau; Standard viền xanh sáng, ô giá nền xanh chữ trắng, nhãn "GÓI ĐỀ XUẤT" hoặc "PHÙ HỢP NHẤT" (không ghi "được chọn nhiều nhất"); mỗi cột 4–6 quyền lợi cụ thể; chỉ dùng dấu check tròn xanh nhỏ; xuất PNG chất lượng cao.
 
 ## Bài học từ việc thật
+- (01/01/2027 · việc thật, Board ghi nhận) Ảnh bảng giá video YEP 3 gói: Board `cho_qa` 11:44 'chờ QA soát rồi trình chị duyệt giá'. Dòng này đặt tên ảnh vào cột ghi chú và câu chờ vào cột tiến độ (lệch cột): ghi đúng `phòng | trạng thái | ghi chú | tiến độ | phòng nhận`.
 - (29/12/2026 · việc thật) Ảnh video tổng kết/báo cáo cơ quan: làm 2 bản (có số và không số), Board `cho_qa` 18:09 "Xong 2 bản: có số và không số".
 - (24/12/2026 · chị sửa phạm vi) Ảnh bảng giá + PDF 9 trang Jiva YEP phải dựng lại 2 lần trong chiều (15:00 theo 15 trang, 15:24 quay về ~45 trang) vì phạm vi báo giá đổi. Trước khi dựng, đọc banner `ĐÃ ĐỔI PHẠM VI`/dòng chị chốt mới nhất ở đầu file báo giá; số trang slide còn ước tính thì ghi "ước tính, chốt sau khi nhận nội dung" trên ảnh và PDF; bản cũ bỏ hẳn, không gửi QA hai bản cùng lúc.
 - (17/12/2026 · chị sửa) Ảnh bảng giá báo giá TAV phim 20 năm: chị yêu cầu dựng lại theo mẫu TVC 5 phút (nền sáng) sau khi bản đầu đã QA đạt. Chị nêu mẫu nào thì bám mẫu đó, hỏi/đọc mẫu trước khi dựng; dựng lại theo mẫu sáng đó.

@@ -28,6 +28,7 @@ Cách gửi file, số lần chỉnh sửa miễn phí, mẫu tin nhắc thanh t
 - (24/11/2026 · chị dặn) Sáng 24/11/2026 không check Zalo khách lạ (nghỉ một lần, đã thêm dòng vào lịch chính). Từ 25/11 trực 8:00–10:30 như thường.
 
 ## Nhận từ phòng khác
+- (01/01/2027 · từ sales) Một khách nhắn Page từ khoảng 09:48 01/01 cần edit (GẤP), Bán hàng nhắc 8 lần đến 17:57 vẫn chưa đọc; khách còn ngại chuyện cọc. Mở hộp thư Page đầu lượt tiếp theo, trả lời theo `kich-ban-tra-loi-nguoi-la.md` (cọc 50%, không nói quá); khách đang có người bên mình nhắn thì không nhắn chồng. Ngoài ra thông báo 08:48 còn một khách khác (hỏi kịch bản) chưa đọc.
 - (31/12/2026 · từ sales) Một khách nhắn Page Vít media khoảng 10:50 31/12 ('độ dài 20p'), Bán hàng nhắc 3 lần đến 17:52 vẫn chưa đọc: mở hộp thư Page đầu lượt, trả lời theo `kich-ban-tra-loi-nguoi-la.md`; khách đang có người bên mình nhắn thì không nhắn chồng.
 - (28/12/2026 · từ sales) Một khách đòi đơn vị Hà Nội + xuất hoá đơn (lặp lại lần 2 sau 26/12; Board `waiting` 13:57 hỏi chị): chờ chị quyết, đừng hứa pháp nhân. Kiểm hộp thư Page và Zalo xem đã trả lời chưa trước khi nhắn lại.
 - (26/12/2026 · từ sales) Hộp thư Page: một khách nhắn khoảng 22h 25/12 về clip 25–30 giây (thông báo bị cắt, Bán hàng nhắc 3 lần trong ngày chưa ai mở). Một khách nhóm thiết kế cần gấp 20–30 poster, đòi đơn vị Hà Nội, xuất VAT, profile và chi phí: chờ chị quyết nhận hay không, đừng hứa VAT/pháp nhân trước.
@@ -36,6 +37,7 @@ Cách gửi file, số lần chỉnh sửa miễn phí, mẫu tin nhắc thanh t
 - (19/12/2026 · từ sales) Khách nhắn Page Vít media (chuông thông báo) mà Bán hàng không mở hộp thư: kiểm hộp thư Page, trả lời theo `kich-ban-tra-loi-nguoi-la.md`; khách đang có người bên mình nhắn thì không nhắn chồng.
 
 ## Bài học từ việc thật
+- (01/01/2027 · việc lặp lại, Board ghi nhận) Tin chăm khách cũ chờ chị duyệt ở tab Nhap_tin: Board `waiting` 31/12 21:16 ghi 15 tin (30/12 cũng 15 tin). Chưa có dòng duyệt: ghi `waiting` 1 lần/ngày, không soạn thêm tin trùng.
 - (28/12/2026 · việc lặp lại, Board ghi nhận) Khách đang làm dở hỏi tiến độ (07:47): ghi `waiting` 08:33 kèm giờ khách hỏi, không tự trả lời tiến độ khi chưa có số liệu từ Dựng. Mở hộp thư Page đầu lượt sáng.
 - (27/12/2026 · tổng kết khách tuần) Tuần 21–27/12: chỉ đọc Zalo 2/7 ngày (5 ngày lịch chạy sau 11:00 nên dừng); 4/7 khách dừng ở chỗ chờ mình trả lời, đều từ Page. Khách Page báo "đã chat qua Zalo" thì kiểm Zalo ở lượt trực gần nhất. Danh sách khách Page chờ trả lời xếp theo hạn khách cần, khách có ngày chiếu lên trước. Vẫn thiếu dòng Board "Zalo DD/MM: N khách lạ, có/không trực được". Trực hộp thư Page và đọc Zalo sau 11:00: đang chờ chị quyết, chưa tự làm.
 - (26/12/2026 · việc lặp lại) Hộp thư Page chưa ai mở đã quá một đêm, Bán hàng nhắc lại 3 lần: mở hộp thư Page đầu lượt sáng và trả lời theo `kich-ban-tra-loi-nguoi-la.md`; 9 tin chăm khách cũ trong Nhap_tin còn chờ chị duyệt (ghi `waiting` hằng ngày, không soạn thêm tin trùng).

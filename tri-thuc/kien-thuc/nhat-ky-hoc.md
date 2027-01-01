@@ -58,3 +58,4 @@
 | 29/12/2026 | Nâng cấp hằng ngày: cmt dạo 2 lượt chiều (7 bình luận); Kịch bản → Thiết kế ảnh video tổng kết/báo cáo cơ quan (2 bản, chờ QA) | sales, kich-ban, thiet-ke |
 | 30/12/2026 | Nâng cấp hằng ngày: cmt dạo 6 lượt (28 bình luận); Dựng phim báo cáo cơ quan v4, v5 ghi waiting chờ QA | sales, dung |
 | 31/12/2026 | Nâng cấp hằng ngày: cmt dạo 6 lượt (18 bình luận); khách nhắn Page ~10:50 chưa ai đọc, nhắc 3 lần cho CSKH; Đăng nhóm sáng bù ghi working không có dòng kết | sales, giao-hang, dang-bai |
+| 01/01/2027 | Nâng cấp hằng ngày: cmt dạo 9 lượt (31 bình luận); khách Page cần edit gấp chưa ai đọc, Bán hàng nhắc 8 lần đến 17:57; Đăng bài chia sẻ CHÀO 2027 dừng ở ~16/30 (Chrome treo); Thiết kế ảnh bảng giá video YEP 3 gói chờ QA | sales, giao-hang, dang-bai, thiet-ke |

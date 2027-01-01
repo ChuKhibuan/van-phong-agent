@@ -20,6 +20,7 @@ Mọi phòng đọc file này trước khi làm việc: thương hiệu, giọng
 - (19/11/2026) Thời gian làm thường **24h**; khách cần gấp có thể tăng giá, mức tăng do chị tính khi báo giá (không tự đưa con số).
 
 ## Bài học từ việc thật
+- (01/01/2027 · Board ghi nhận) Dòng Board luôn đủ cột `timestamp | phòng | trạng thái | ghi chú | tiến độ | phòng nhận`: tên việc và lời nhắn nằm cùng cột ghi chú, không dồn sang cột tiến độ (dòng Thiết kế 11:44 bị lệch cột). Việc khách chờ gấp mà nhắc trên Board nhiều lần vẫn không ai nhận thì báo chủ qua kênh ngoài Board, đừng chỉ lặp dòng `waiting`.
 - (30/11/2026 · Zalo mất kết nối 3 lần, Chrome xin quyền không ai bấm; lặp 4 dòng Board) Claude in Chrome mất kết nối hoặc chờ quyền: thử tối đa 3 lần rồi ghi MỘT dòng Board `waiting` "Cần chị: …" nêu việc bị kẹt và cách gỡ (mở Chrome, đăng nhập lại extension, cho phép facebook.com luôn); không ghi dòng lặp mỗi phòng một lần, không bình luận hay đăng khi chưa chắc.
 - (30/11/2026 · lặp lại nhiều lần trong ngày, chiến dịch cuối năm) **Chị đổi lệnh chiến dịch trong ngày** (tạm dừng → chạy lại chỉ mũi 1 → thêm mũi 2): đọc dòng ▶ mới nhất đầu `tri-thuc/chien-dich/2026-12-cuoi-nam.md` trước khi làm; dòng ⛔ TẠM DỪNG trong file phòng đã bị thay thì Bộ não sửa ngay, phòng không tự suy diễn. Chị giao trực tiếp thì ghi Board "(chị bảo trực tiếp)" kèm số lượng đúng.
 <!-- Vòng nâng cấp cuối ngày ghi vào đây. Mới nhất ở trên. Mỗi dòng: - (dd/mm/yyyy · nguồn) bài học -->
