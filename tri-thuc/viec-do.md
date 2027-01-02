@@ -61,3 +61,4 @@ Bộ não đọc file này khi chủ hỏi "còn việc gì dở", "hôm qua là
 - (từ 01/01) **Chia sẻ CHÀO 2027** · Đăng bài: `blocked` 16:10 ở ~16/30 vì Chrome treo; chưa kiểm chờ duyệt/bị gỡ.
 - (từ 01/01) **Ảnh bảng giá video YEP 3 gói** · QA: soát rồi trình chị duyệt giá (Board `cho_qa` 11:44).
 - (từ 31/12) **Đăng nhóm sáng (bù) 31/12** · Đăng bài: Board `working` 12:20, chưa có dòng kết; kiểm đã xong chưa và bài chờ duyệt.
+- (từ 02/01) **Tin Page Phương Kem và Thao Nguyen chưa đọc** · Giao hàng/CSKH: mở hộp thư Page; tin Thao Nguyen chưa rõ khách hay cộng tác viên (Board `waiting` 08:55, 13:54).
